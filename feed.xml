@@ -5,7 +5,7 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:26:05 -0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 08:39:10 -0000</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
@@ -13,13 +13,22 @@
     <link>https://cyberbriefdaily.com/</link>
   </image>
   <item>
+    <title>Growing Geopolitical Risk Fuels Cyber-Attacks</title>
+    <link>https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</guid>
+    <description></description>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 -0000</pubDate>
+    <category>Cyber Threats</category><category>Nation State</category><category>Geopolitics</category><category>Critical Infrastructure</category>
+    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
     <title>The FCA warns of imminent cyber-war</title>
     <link>https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</guid>
     <description></description>
     <pubDate>Thu, 03 Dec 2026 09:00:00 -0000</pubDate>
     <category>Nation-State Threats</category><category>Financial Sector Security</category>
-    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>UK DWP cyber-attack may be politically motivated</title>
@@ -28,7 +37,7 @@
     <description></description>
     <pubDate>Fri, 27 Nov 2026 09:00:00 -0000</pubDate>
     <category>Nation-State Threats</category><category>UK Cybersecurity</category>
-    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Java contains glaring security flaws</title>
@@ -37,7 +46,7 @@
     <description></description>
     <pubDate>Fri, 20 Nov 2026 10:00:00 -0000</pubDate>
     <category>Vulnerabilities</category><category>Java</category><category>CISA</category>
-    <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-pointing.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Organizations warned to prepare for MSN brand phishing attacks</title>
@@ -82,7 +91,7 @@
     <description></description>
     <pubDate>Fri, 30 Oct 2026 10:00:00 -0000</pubDate>
     <category>Cryptocurrency</category><category>Cybercrime</category>
-    <enclosure url="https://cyberbriefdaily.com/images/robot-pointing.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Massive fallout expected worldwide from PHP flaws</title>
@@ -91,7 +100,7 @@
     <description></description>
     <pubDate>Wed, 28 Oct 2026 10:00:00 -0000</pubDate>
     <category>Vulnerabilities</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Rogue AI agent becomes a super criminal</title>
@@ -118,7 +127,7 @@
     <description></description>
     <pubDate>Fri, 16 Oct 2026 10:00:00 -0000</pubDate>
     <category>Agentic AI</category><category>Malware</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>France&#x27;s food supplies hit by cyber-attack</title>
@@ -145,7 +154,7 @@
     <description></description>
     <pubDate>Thu, 08 Oct 2026 09:00:00 -0000</pubDate>
     <category>Cyber Threats</category><category>Nation State</category>
-    <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Who Will Pay for AI&#x27;s $6 Trillion Future?</title>
@@ -217,7 +226,7 @@
     <description></description>
     <pubDate>Sat, 12 Sep 2026 10:00:00 -0000</pubDate>
     <category>Government</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>UK Cyber Security and Resilience Bill Faces Lords Criticism Over AI Gap</title>
@@ -272,15 +281,6 @@
     <pubDate>Sat, 29 Aug 2026 10:00:00 -0000</pubDate>
     <category>Agentic AI</category><category>News</category>
     <enclosure url="https://cyberbriefdaily.com/images/code-screen.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Iranian Cyber-Attack Shuts Down a UK Power Plant</title>
-    <link>https://cyberbriefdaily.com/articles/iranian-cyber-attack-shuts-down-uk-power-plant.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/iranian-cyber-attack-shuts-down-uk-power-plant.html</guid>
-    <description></description>
-    <pubDate>Tue, 25 Aug 2026 10:00:00 -0000</pubDate>
-    <category>Critical Infrastructure</category><category>Cyber Attacks</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/phone-lock.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
