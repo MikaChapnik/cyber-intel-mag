@@ -5,13 +5,22 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 08:58:09 -0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 16:38:31 -0000</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
     <title>Cyber Brief Daily</title>
     <link>https://cyberbriefdaily.com/</link>
   </image>
+  <item>
+    <title>UK Launches National Cyber Action Plan</title>
+    <link>https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</guid>
+    <description></description>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 -0000</pubDate>
+    <category>Cybersecurity Policy</category><category>Ransomware</category><category>UK Government</category>
+    <enclosure url="https://cyberbriefdaily.com/images/shield-icon.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Growing Geopolitical Risk Fuels Cyber-Attacks</title>
     <link>https://cyberbriefdaily.com/articles/growing-geopolitical-risk-fuels-cyber-attacks.html</link>
@@ -20,6 +29,15 @@
     <pubDate>Mon, 07 Dec 2026 09:00:00 -0000</pubDate>
     <category>Geopolitics</category><category>Critical Infrastructure</category>
     <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Growing Geopolitical Risk Fuels Cyber-Attacks</title>
+    <link>https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</guid>
+    <description></description>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 -0000</pubDate>
+    <category>Cyber Threats</category><category>Nation State</category><category>Geopolitics</category><category>Critical Infrastructure</category>
+    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>The FCA warns of imminent cyber-war</title>
@@ -263,15 +281,6 @@
     <pubDate>Tue, 01 Sep 2026 10:00:00 -0000</pubDate>
     <category>Artificial Intelligence</category><category>Cybersecurity</category><category>News</category>
     <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>China and Russia target German companies</title>
-    <link>https://cyberbriefdaily.com/articles/china-russia-target-german-companies.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/china-russia-target-german-companies.html</guid>
-    <description></description>
-    <pubDate>Tue, 01 Sep 2026 10:00:00 -0000</pubDate>
-    <category>Nation-State Threats</category><category>Cybersecurity</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy-monitors.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
