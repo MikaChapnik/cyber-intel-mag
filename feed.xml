@@ -5,13 +5,22 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 17:11:57 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 13:51:59 -0000</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
     <title>Cyber Brief Daily</title>
     <link>https://cyberbriefdaily.com/</link>
   </image>
+  <item>
+    <title>Ransomware Gang Becomes Murder Inc</title>
+    <link>https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</guid>
+    <description></description>
+    <pubDate>Wed, 23 Dec 2026 10:00:00 -0000</pubDate>
+    <category>Ransomware</category><category>Cybercrime</category><category>Arrests</category>
+    <enclosure url="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>New Ransomware Gang Targets Healthcare</title>
     <link>https://cyberbriefdaily.com/articles/new-ransomware-gang-targets-healthcare.html</link>
@@ -272,15 +281,6 @@
     <pubDate>Wed, 09 Sep 2026 10:00:00 -0000</pubDate>
     <category>Legislation</category><category>News</category>
     <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Rogue AI Agents Run Amok</title>
-    <link>https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</guid>
-    <description></description>
-    <pubDate>Fri, 04 Sep 2026 10:00:00 -0000</pubDate>
-    <category>Agentic AI</category><category>AI Security</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
