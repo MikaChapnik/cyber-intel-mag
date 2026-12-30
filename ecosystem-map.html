@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google-site-verification" content="gJX3E90C6oQEFAJsO88DzoVOkqECFYRSu3JZ3epLmj4">
 <title>Cybersecurity Ecosystem Map | Cyber Brief Daily</title>
-<meta name="description" content="In-depth cybersecurity analysis, breaking news, and expert interviews. Trusted by professionals worldwide.">
-<link rel="canonical" href="https://cyberbriefdaily.com">
+<meta name="description" content="Interactive cybersecurity vendor ecosystem map covering EDR, SIEM, IAM, MDR, cloud security, email security, and more.">
+<link rel="canonical" href="https://cyberbriefdaily.com/ecosystem-map.html">
 <meta property="og:title" content="Cybersecurity Ecosystem Map | Cyber Brief Daily">
-<meta property="og:description" content="In-depth cybersecurity analysis, breaking news, and expert interviews. Trusted by professionals worldwide.">
+<meta property="og:description" content="Interactive cybersecurity vendor ecosystem map covering EDR, SIEM, IAM, MDR, cloud security, email security, and more.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://cyberbriefdaily.com">
+<meta property="og:url" content="https://cyberbriefdaily.com/ecosystem-map.html">
 <meta property="og:image" content="https://cyberbriefdaily.com/images/dark-hoodie.jpg">
 <meta property="og:site_name" content="Cyber Brief Daily">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cybersecurity Ecosystem Map | Cyber Brief Daily">
-<meta name="twitter:description" content="In-depth cybersecurity analysis, breaking news, and expert interviews. Trusted by professionals worldwide.">
+<meta name="twitter:description" content="Interactive cybersecurity vendor ecosystem map covering EDR, SIEM, IAM, MDR, cloud security, email security, and more.">
 <meta name="twitter:image" content="https://cyberbriefdaily.com/images/dark-hoodie.jpg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="512x512" href="/favicon.png">
@@ -23,15 +23,121 @@
 <link rel="alternate" type="application/rss+xml" title="Cyber Brief Daily" href="https://cyberbriefdaily.com/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=DM+Serif+Display&family=DM+Serif+Text:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=DM+Serif+Display&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=DM+Serif+Text:ital@0;1&family=Roboto+Condensed:wght@400;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=DM+Serif+Display&family=DM+Serif+Text:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Roboto+Condensed:wght@400;700&display=swap"></noscript>
 <link rel="stylesheet" href="./css/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Cyber Brief Daily",
-  "url": "https://cyberbriefdaily.com",
-  "description": "In-depth cybersecurity analysis, breaking news, and expert interviews.",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is EDR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Endpoint Detection and Response (EDR) solutions continuously monitor endpoint devices to detect, investigate, and respond to advanced threats. Leading vendors include CrowdStrike, SentinelOne, and Microsoft Defender."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What vendors offer SIEM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Major Security Information and Event Management (SIEM) vendors include Splunk, Microsoft Sentinel, IBM QRadar, Elastic Security, Exabeam, and LogRhythm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the leading IAM vendors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading Identity and Access Management vendors include Okta, Microsoft Entra ID, CyberArk, BeyondTrust, Ping Identity, and SailPoint."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is MDR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Managed Detection and Response (MDR) services provide outsourced threat monitoring, detection, and response capabilities. Key providers include Secureworks, Arctic Wolf, Rapid7, Expel, Red Canary, and Huntress."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the top threat intelligence platforms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading threat intelligence platforms and providers include Recorded Future, Mandiant (Google), CrowdStrike Falcon Intel, Flashpoint, Intel 471, and the open-source MISP platform."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What SOAR platforms exist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading SOAR platforms include Palo Alto XSOAR, Splunk SOAR, IBM SOAR, Swimlane, Tines, and Torq. These tools automate security workflows and orchestrate responses across the security stack."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the top cloud security vendors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Top cloud security vendors include Wiz, Orca Security, Lacework, Palo Alto Prisma Cloud, Aqua Security, and Sysdig. These platforms address cloud posture management, workload protection, and compliance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who are the leading email security vendors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading email security vendors include Proofpoint, Mimecast, Abnormal Security, Cofense, Tessian, and Egress. Email remains the top attack vector, making this a critical security category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who are the top network security vendors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Top network security vendors include Palo Alto Networks, Fortinet, Check Point, Cisco, Zscaler, and Netskope. Modern network security increasingly relies on cloud-delivered SASE architectures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tools are used for vulnerability management?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading vulnerability management platforms include Tenable (Nessus), Qualys, Rapid7 InsightVM, Wiz, Armis, and Claroty. These tools continuously scan for and prioritize vulnerabilities across environments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who provides incident response services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Leading incident response firms include Mandiant (Google), CrowdStrike Services, Palo Alto Unit 42, Kroll, Secureworks, and Coveware (ransomware specialist). These firms are called in after major breaches."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What backup solutions protect against ransomware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ransomware-resilient backup and recovery solutions include Veeam, Rubrik, Cohesity, Zerto, Commvault, and Druva. Immutable backups and air-gapped copies are essential for ransomware recovery."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Cybersecurity Vendor Ecosystem Map",
+  "url": "https://cyberbriefdaily.com/ecosystem-map.html",
+  "description": "A visual map of the cybersecurity product ecosystem organized by category.",
   "publisher": {
     "@type": "Organization",
     "name": "Cyber Brief Daily",

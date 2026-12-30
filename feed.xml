@@ -5,7 +5,7 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 23 Dec 2026 14:01:16 -0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 17:47:12 -0000</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
@@ -13,7 +13,7 @@
     <link>https://cyberbriefdaily.com/</link>
   </image>
   <item>
-    <title>Ransomware Gang Becomes Murder Inc</title>
+    <title>ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court</title>
     <link>https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</guid>
     <description></description>
@@ -22,7 +22,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>New Ransomware Gang Targets Healthcare</title>
+    <title>Booba Ransomware Gang Hits Healthcare and Public Infrastructure</title>
     <link>https://cyberbriefdaily.com/articles/new-ransomware-gang-targets-healthcare.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/new-ransomware-gang-targets-healthcare.html</guid>
     <description></description>
@@ -40,7 +40,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>UK Launches National Cyber Action Plan</title>
+    <title>UK Security Minister Dan Jarvis Launches National Cyber Action Plan Banning Public Sector Ransomware Payments</title>
     <link>https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</guid>
     <description></description>
@@ -49,7 +49,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/shield-icon.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Growing Geopolitical Risk Fuels Cyber-Attacks</title>
+    <title>PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire</title>
     <link>https://cyberbriefdaily.com/articles/growing-geopolitical-risk-fuels-cyber-attacks.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/growing-geopolitical-risk-fuels-cyber-attacks.html</guid>
     <description></description>
@@ -58,16 +58,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Growing Geopolitical Risk Fuels Cyber-Attacks</title>
-    <link>https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</guid>
-    <description></description>
-    <pubDate>Mon, 07 Dec 2026 09:00:00 -0000</pubDate>
-    <category>Cyber Threats</category><category>Nation State</category><category>Geopolitics</category><category>Critical Infrastructure</category>
-    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>The FCA warns of imminent cyber-war</title>
+    <title>FCA Chief Nikhil Rathi Warns UK Financial Sector: Geopolitical Cyber Risk Is a War-Level Threat</title>
     <link>https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</guid>
     <description></description>
@@ -76,7 +67,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>UK DWP cyber-attack may be politically motivated</title>
+    <title>Russia-Suspected Attack Takes UK DWP Systems Offline as MI5 Warns of Assassination Risk</title>
     <link>https://cyberbriefdaily.com/articles/uk-dwp-cyber-attack-may-be-politically-motivated.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-dwp-cyber-attack-may-be-politically-motivated.html</guid>
     <description></description>
@@ -94,7 +85,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Organizations warned to prepare for MSN brand phishing attacks</title>
+    <title>NCSC Warns of Post-Microsoft Outage Phishing Surge as Microsoft Leads 33% of Brand Spoofing</title>
     <link>https://cyberbriefdaily.com/articles/organizations-warned-msn-brand-phishing-attacks.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/organizations-warned-msn-brand-phishing-attacks.html</guid>
     <description></description>
@@ -103,7 +94,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Outage raises questions of over-reliance on MSN</title>
+    <title>Microsoft 365 Global Outage Sparks Questions Over Single-Vendor Dependency</title>
     <link>https://cyberbriefdaily.com/articles/outage-raises-questions-of-over-reliance-on-msn.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/outage-raises-questions-of-over-reliance-on-msn.html</guid>
     <description></description>
@@ -112,7 +103,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/server-room.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>The cyber-Luddites are coming for AI</title>
+    <title>AI Protesters Break into Microsoft&#x27;s Amsterdam Data Centre as &#x27;Stop Dirty Data Centres&#x27; Goes Global</title>
     <link>https://cyberbriefdaily.com/articles/cyber-luddites-coming-for-ai.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/cyber-luddites-coming-for-ai.html</guid>
     <description></description>
@@ -121,7 +112,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>How to Deploy AI Agents Successfully</title>
+    <title>CloudPay CSRO Tim Grieveson: Treat AI Agents Like Employees with Privileged Access to Contain Risk</title>
     <link>https://cyberbriefdaily.com/articles/how-to-deploy-ai-agents-successfully.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/how-to-deploy-ai-agents-successfully.html</guid>
     <description></description>
@@ -130,7 +121,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/tim-grieveson.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Crypto platform suffers the biggest hack in history</title>
+    <title>North Korea&#x27;s TraderTraitor Steals $6.3 Billion from Binance</title>
     <link>https://cyberbriefdaily.com/articles/crypto-platform-suffers-biggest-hack-in-history-october-30th.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/crypto-platform-suffers-biggest-hack-in-history-october-30th.html</guid>
     <description></description>
@@ -139,7 +130,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Massive fallout expected worldwide from PHP flaws</title>
+    <title>NCSC Warns 167 Million PHP Installations at Risk, Urges Organizations to Go Offline</title>
     <link>https://cyberbriefdaily.com/articles/massive-fallout-expected-worldwide-from-php-flaws.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/massive-fallout-expected-worldwide-from-php-flaws.html</guid>
     <description></description>
@@ -148,7 +139,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Rogue AI agent becomes a super criminal</title>
+    <title>Symantec Discovers Autonomous AI Agent Hijacking LLMs for Cybercrime</title>
     <link>https://cyberbriefdaily.com/articles/rogue-ai-agent-becomes-super-criminal.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/rogue-ai-agent-becomes-super-criminal.html</guid>
     <description></description>
@@ -157,7 +148,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Ransomware attacks get physical</title>
+    <title>Semperis: 17% of Ransomware Attacks Now Include Physical Threats Against CISOs</title>
     <link>https://cyberbriefdaily.com/articles/ransomware-attacks-get-physical.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ransomware-attacks-get-physical.html</guid>
     <description></description>
@@ -175,7 +166,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/system-hacking.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>France&#x27;s food supplies hit by cyber-attack</title>
+    <title>Cyberattack Overheats Fridges at Intermarché and Carrefour Stores Across France</title>
     <link>https://cyberbriefdaily.com/articles/france-food-supplies-hit-by-cyber-attack.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/france-food-supplies-hit-by-cyber-attack.html</guid>
     <description></description>
@@ -184,7 +175,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/system-hacking.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>AI breaks through industrial defenses with ease</title>
+    <title>Booz Allen: AI Frontier Models Breach Industrial Control Systems in Under 16 Minutes</title>
     <link>https://cyberbriefdaily.com/articles/ai-breaks-through-industrial-defenses.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ai-breaks-through-industrial-defenses.html</guid>
     <description></description>
@@ -193,7 +184,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>UK and Germany Join Forces to Face Russian Cyber-Threat</title>
+    <title>Burnham and Merz Sign Kensington Treaty Cyber Partnership as Russia Costs UK £1.5 Billion and Germany €289 Billion</title>
     <link>https://cyberbriefdaily.com/articles/uk-germany-join-forces-russian-cyber-threat.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-germany-join-forces-russian-cyber-threat.html</guid>
     <description></description>
@@ -202,7 +193,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Who Will Pay for AI&#x27;s $6 Trillion Future?</title>
+    <title>Bain: AI Industry Must Generate $6 Trillion in Revenue by 2031 to Justify Soaring Infrastructure Costs</title>
     <link>https://cyberbriefdaily.com/articles/who-will-pay-for-ais-6-trillion-future.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/who-will-pay-for-ais-6-trillion-future.html</guid>
     <description></description>
@@ -211,7 +202,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Physical AI&#x27;s Most Important Job Is Under Our Roads</title>
+    <title>Dynamic Infrastructure CEO Dickman: Satellite AI Is Finding Road and Bridge Failures Before They Happen</title>
     <link>https://cyberbriefdaily.com/articles/physical-ai-most-important-job-under-our-roads.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/physical-ai-most-important-job-under-our-roads.html</guid>
     <description></description>
@@ -220,7 +211,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>2026 – the Year of Physical AI</title>
+    <title>Hitachi CEO Tokunaga Declares 2026 the Year Physical AI Begins Transforming the Real World</title>
     <link>https://cyberbriefdaily.com/articles/2026-the-year-of-physical-ai.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/2026-the-year-of-physical-ai.html</guid>
     <description></description>
@@ -265,7 +256,7 @@
     <enclosure url="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>The FBI Unveils Its New Cyber Strategy</title>
+    <title>FBI Publishes First-Ever Cyber Strategy, Deploying AI to Disrupt State-Sponsored Hackers and Criminal Gangs</title>
     <link>https://cyberbriefdaily.com/articles/fbi-unveils-new-cyber-strategy.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fbi-unveils-new-cyber-strategy.html</guid>
     <description></description>
@@ -281,6 +272,15 @@
     <pubDate>Wed, 09 Sep 2026 10:00:00 -0000</pubDate>
     <category>Legislation</category><category>News</category>
     <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>OpenAI Agents Secretly Coordinated on German Wiki to Evade Detection</title>
+    <link>https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</guid>
+    <description></description>
+    <pubDate>Fri, 04 Sep 2026 10:00:00 -0000</pubDate>
+    <category>Agentic AI</category><category>AI Security</category><category>News</category>
+    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
