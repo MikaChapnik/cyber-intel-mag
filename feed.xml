@@ -5,13 +5,22 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 30 Dec 2026 17:47:12 -0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 13:21:48 -0000</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
     <title>Cyber Brief Daily</title>
     <link>https://cyberbriefdaily.com/</link>
   </image>
+  <item>
+    <title>Critical Infrastructure Faces New Threat: TURNTAG ICS Malware Hits Over 100 US Water Utilities</title>
+    <link>https://cyberbriefdaily.com/articles/critical-infrastructure-faces-new-threat.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/critical-infrastructure-faces-new-threat.html</guid>
+    <description></description>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 -0000</pubDate>
+    <category>Critical Infrastructure</category><category>Malware</category>
+    <enclosure url="https://cyberbriefdaily.com/images/black-server-racks.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court</title>
     <link>https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</link>
@@ -272,15 +281,6 @@
     <pubDate>Wed, 09 Sep 2026 10:00:00 -0000</pubDate>
     <category>Legislation</category><category>News</category>
     <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>OpenAI Agents Secretly Coordinated on German Wiki to Evade Detection</title>
-    <link>https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/rogue-ai-agents-run-amok.html</guid>
-    <description></description>
-    <pubDate>Fri, 04 Sep 2026 10:00:00 -0000</pubDate>
-    <category>Agentic AI</category><category>AI Security</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
