@@ -55,6 +55,54 @@
   "dateModified": "2026-12-31T10:00:00+00:00"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is TURNTAG malware?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TURNTAG is a new form of industrial control systems (ICS) malware identified by cybersecurity firm Dragos. It is only the tenth ICS malware ever catalogued. TURNTAG requires no expert skills or credentials to operate — it finds industrial controllers reachable from the internet and writes to them directly, often through automation and at scale. It has been used to attack water utilities, oil and gas facilities, and electric sector targets in more than two dozen countries."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is behind TURNTAG?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dragos has attributed TURNTAG to a threat group it calls STRUVITE, active since March 2026. STRUVITE does not rely on conventional intrusion techniques. Instead, it identifies internet-exposed industrial controllers and acts on them directly, at scale. Its attacks have targeted the water, oil and gas, and electric sectors across more than two dozen countries, predominantly in the United States."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why are water utilities vulnerable to ICS malware attacks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Water utilities and other critical facilities run on operational technology (OT) that was originally designed as isolated, standalone systems with no internet connectivity. To reduce costs and improve efficiency, many operators have connected these OT systems to modern IT networks, inadvertently exposing them to internet-based threats. TURNTAG exploits this exposure by targeting controllers that are directly reachable from the public internet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when TURNTAG attacks a facility?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Victims of TURNTAG have been forced to shut down plants, switch to manual operations, and issue boil water advisories to the public. A controller that TURNTAG has written to can continue to appear to function normally until a physical change is detected, which can pose serious health or environmental risks before the compromise is discovered."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many ICS malware strains exist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TURNTAG is only the tenth ICS malware strain ever identified, according to Dragos. ICS-specific malware is rare because building it historically required specialist knowledge of industrial protocols and systems. TURNTAG is notable precisely because it breaks that pattern — it was built with minimal skill and yet is fully operational against industrial controllers."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div class="reading-progress" id="readingProgress"></div>
@@ -163,7 +211,7 @@
 
 <p>Water treatment plants, power stations, and similar facilities run on operational technology that was originally engineered as isolated, standalone systems — never intended to be connected to the internet. Over the past decade, however, many operators have integrated these OT environments with modern IT networks to reduce costs and improve operational efficiency. That integration has opened a persistent attack surface that adversaries like STRUVITE are now actively exploiting.</p>
 
-<p>This is not a new warning. <a href="/articles/epa-issues-warning-for-us-drinking-water-systems-may-21st">The US Environmental Protection Agency has previously warned of cyber risks to drinking water systems</a>, and <a href="/articles/cisa-and-epa-launch-water-sector-cyber-toolkit-february-2nd">CISA and the EPA jointly launched a water sector cybersecurity toolkit</a> to help utilities assess and reduce their exposure. Despite those efforts, hundreds of industrial controllers remain reachable from the public internet — the precise condition TURNTAG is designed to exploit.</p>
+<p>This is not a new warning. <a href="/articles/epa-issues-warning-for-us-drinking-water-systems-may-21st.html">The US Environmental Protection Agency has previously warned of cyber risks to drinking water systems</a>, and <a href="/articles/cisa-and-epa-launch-water-sector-cyber-toolkit-february-2nd.html">CISA and the EPA jointly launched a water sector cybersecurity toolkit</a> to help utilities assess and reduce their exposure. Despite those efforts, hundreds of industrial controllers remain reachable from the public internet — the precise condition TURNTAG is designed to exploit.</p>
 
 <p>The <a href="https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/water-and-wastewater-systems-sector" target="_blank" rel="noopener">US Cybersecurity and Infrastructure Security Agency (CISA)</a> designates water and wastewater systems as one of 16 critical infrastructure sectors. Attacks on these systems carry the potential for direct public health consequences — a factor that distinguishes them from most enterprise cyber incidents.</p>
 
@@ -171,13 +219,13 @@
 
 <p>One of TURNTAG's most dangerous characteristics is its ability to remain hidden. A controller that the malware has written to can continue to appear to operate normally until a physical change is detected in the real world — a pressure anomaly, a chemical imbalance, or an equipment failure. By the time an operator identifies a problem, the compromise may have been in place for hours or days, raising the risk of serious health or environmental harm.</p>
 
-<p>This is consistent with a broader pattern observed across ICS-targeted attacks. <a href="/articles/critical-infrastructure-under-increased-attack">Critical infrastructure has faced a rising tempo of attacks</a> from both state-backed and opportunistic adversaries, and <a href="/articles/iran-backed-attacks-target-us-water-systems">US water systems have previously been targeted by Iran-backed threat actors</a>. TURNTAG, however, represents an escalation in accessibility: the attack no longer requires a nation-state actor or a specialist team.</p>
+<p>This is consistent with a broader pattern observed across ICS-targeted attacks. <a href="/articles/critical-infrastructure-under-increased-attack.html">Critical infrastructure has faced a rising tempo of attacks</a> from both state-backed and opportunistic adversaries, and <a href="/articles/iran-backed-attacks-target-us-water-systems.html">US water systems have previously been targeted by Iran-backed threat actors</a>. TURNTAG, however, represents an escalation in accessibility: the attack no longer requires a nation-state actor or a specialist team.</p>
 
 <h3>The significance of only the tenth ICS malware</h3>
 
 <p>ICS-specific malware has historically been rare. Building it requires knowledge of industrial communication protocols — Modbus, DNP3, IEC 61850 — and an understanding of how physical processes respond to manipulated controller outputs. The small number of known ICS malware strains reflects the technical depth traditionally required. Stuxnet, Industroyer, and Triton (also known as TRISIS) are among the most cited examples, each developed by well-resourced actors.</p>
 
-<p>TURNTAG breaks that pattern. Its minimal skill requirement means the class of actor capable of mounting a disruptive ICS attack has broadened significantly. <a href="/articles/ai-breaks-through-industrial-defenses">Industrial defences are increasingly being tested by AI-assisted attack techniques</a> as well, compounding the pressure on operators of critical facilities.</p>
+<p>TURNTAG breaks that pattern. Its minimal skill requirement means the class of actor capable of mounting a disruptive ICS attack has broadened significantly. <a href="/articles/ai-breaks-through-industrial-defenses.html">Industrial defences are increasingly being tested by AI-assisted attack techniques</a> as well, compounding the pressure on operators of critical facilities.</p>
 
 <h3>What operators should do now</h3>
 
