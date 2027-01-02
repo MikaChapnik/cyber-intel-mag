@@ -23,4 +23,3 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://cyberbriefdaily.com/sitemap.xml
-Sitemap: https://cyberbriefdaily.com/news-sitemap.xml

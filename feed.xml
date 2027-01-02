@@ -5,7 +5,7 @@
   <link>https://cyberbriefdaily.com/</link>
   <description>In-depth cybersecurity analysis, breaking news, and expert interviews.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 02 Jan 2027 13:57:07 -0000</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 14:40:46 GMT</lastBuildDate>
   <atom:link href="https://cyberbriefdaily.com/feed.xml" rel="self" type="application/rss+xml"/>
   <image>
     <url>https://cyberbriefdaily.com/images/dark-hoodie.jpg</url>
@@ -16,8 +16,8 @@
     <title>Critical Infrastructure Faces New Threat: TURNTAG ICS Malware Hits Over 100 US Water Utilities</title>
     <link>https://cyberbriefdaily.com/articles/critical-infrastructure-faces-new-threat.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/critical-infrastructure-faces-new-threat.html</guid>
-    <description>A new and highly accessible form of industrial control systems (ICS) malware — designated TURNTAG by cybersecurity firm Dragos — has been used to attack critical infrastructure across the world, striking more than 100 water utilities in the United States and facilities in countries including the Uni</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/black-server-racks.jpg" alt="Critical Infrastructure Faces New Threat: TURNTAG ICS Malware Hits Over 100 US Water Utilities" style="max-width:100%"/></p>
+    <description>A new and highly accessible form of industrial control systems (ICS) malware — designated TURNTAG by cybersecurity firm Dragos — has been used to attack critical infrastructure across the world, striking more than 100 water utilities in the United States and facilities in countries including the</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/ai-robot.jpg" alt="Critical Infrastructure Faces New Threat: TURNTAG ICS Malware Hits Over 100 US Water Utilities" style="max-width:100%"/></p>
 <p>A new and highly accessible form of industrial control systems (ICS) malware — designated <strong>TURNTAG</strong> by cybersecurity firm <a href="https://www.dragos.com" target="_blank" rel="noopener">Dragos</a> — has been used to attack critical infrastructure across the world, striking more than 100 water utilities in the United States and facilities in countries including the United Kingdom. TURNTAG is only the tenth ICS malware strain ever catalogued. Its victims have been forced to shut down plants, switch to manual operations, and issue boil water advisories to the public.</p>
 
 <h3>What is TURNTAG and who is behind it?</h3>
@@ -53,16 +53,16 @@
 <p>Beyond network segmentation, operators should conduct an asset inventory to identify every controller with an internet-facing interface and assess whether that exposure is necessary. Any controller that TURNTAG could reach is a controller that any adversary — skilled or not — can now reach.</p>
 
 <p><strong>Key takeaway:</strong> TURNTAG does not require a nation-state or a specialist to cause real-world harm at a water treatment plant or power facility. The democratisation of ICS malware means that the number of actors capable of disrupting critical infrastructure has grown substantially. The underlying vulnerability — internet-exposed industrial controllers — is not new, but the ease with which it can now be exploited is.</p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 10:00:00 -0000</pubDate>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 GMT</pubDate>
     <category>Critical Infrastructure</category><category>Malware</category>
-    <enclosure url="https://cyberbriefdaily.com/images/black-server-racks.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court</title>
     <link>https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ransomware-gang-becomes-murder-inc.html</guid>
-    <description>The line between cybercrime and violent crime blurred further on 21 December 2026 when Pepijn van der Stap, an alleged leader of the ShinyHunters ransomware gang, appeared before a Dutch court accused of masterminding a murder-for-hire plot targeting a Google security researcher. On the same day, a </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" alt="ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court" style="max-width:100%"/></p>
+    <description>The line between cybercrime and violent crime blurred further on 21 December 2026 when Pepijn van der Stap, an alleged leader of the ShinyHunters ransomware gang, appeared before a Dutch court accused of masterminding a murder-for-hire plot targeting a Google security researcher. On the same day, a</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/cyber-spy.jpg" alt="ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court" style="max-width:100%"/></p>
 <p>The line between cybercrime and violent crime blurred further on 21 December 2026 when <strong>Pepijn van der Stap</strong>, an alleged leader of the <strong>ShinyHunters</strong> ransomware gang, appeared before a Dutch court accused of masterminding a <strong>murder-for-hire plot</strong> targeting a Google security researcher. On the same day, a US grand jury indictment named two more alleged members of the gang — 23-year-old <strong>Adel Zohair El Mainy</strong> and 27-year-old <strong>Rafael Lenoir</strong>, both French nationals arrested in France in 2025.</p>
 
 <h2>ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court</h2>
@@ -94,16 +94,16 @@
 <p>Law enforcement cooperation between the Netherlands, France, and the United States will be essential if prosecutions are to succeed. The simultaneous Dutch court appearance and US grand jury indictment on the same day suggest that cross-border coordination is already well advanced.</p>
 
 <p><em>By John Wilkes</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 10:00:00 -0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate>
     <category>Ransomware</category><category>Cybercrime</category><category>Arrests</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Booba Ransomware Gang Hits Healthcare and Public Infrastructure</title>
     <link>https://cyberbriefdaily.com/articles/new-ransomware-gang-targets-healthcare.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/new-ransomware-gang-targets-healthcare.html</guid>
-    <description>Unit 42, the threat intelligence division of California-based cybersecurity company Palo Alto Networks, has tracked a new cybercriminal group operating publicly under the name Booba. The group specialises in targeting healthcare organisations using a technique known as double extortion — coupling a </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/bitcoin-padlocks.jpg" alt="Booba Ransomware Gang Hits Healthcare and Public Infrastructure" style="max-width:100%"/></p>
+    <description>Unit 42, the threat intelligence division of California-based cybersecurity company Palo Alto Networks, has tracked a new cybercriminal group operating publicly under the name Booba. The group specialises in targeting healthcare organisations using a technique known as double extortion — coupling a</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/computer-monitor.jpg" alt="Booba Ransomware Gang Hits Healthcare and Public Infrastructure" style="max-width:100%"/></p>
 <p><a href="https://unit42.paloaltonetworks.com/" rel="noopener noreferrer" target="_blank">Unit 42</a>, the threat intelligence division of California-based cybersecurity company <strong>Palo Alto Networks</strong>, has tracked a new cybercriminal group operating publicly under the name <strong>Booba</strong>. The group specialises in targeting healthcare organisations using a technique known as <strong>double extortion</strong> — coupling a ransomware demand with the threat of leaking confidential data on Booba's dark web leak site.</p>
 
 <p>Perversely, the group couches its ransom demands in polite, service-oriented terms, referring to itself as a company "specialising in data decryption services". That branding does nothing to mask the ruthless efficiency of its campaign, which also targets state and local government. Booba primarily hits organisations in the US — accounting for roughly 70 per cent of geographically identified victims — with additional victims reported in Canada, Switzerland, France, Germany, Mexico, the UK, Russia, Spain and the Netherlands.</p>
@@ -135,16 +135,16 @@
 <p>The emergence of Booba follows a broader trend of ransomware groups deliberately focusing on sectors — healthcare, local government, water utilities — where operational disruption carries immediate human consequences and where security investment has historically lagged behind that of financial services or large enterprises.</p>
 
 <p><em>By Tony Glover</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 10:00:00 -0000</pubDate>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate>
     <category>Ransomware</category><category>Healthcare</category><category>Cybercrime</category>
-    <enclosure url="https://cyberbriefdaily.com/images/bitcoin-padlocks.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Interpol Busts €355 Million Akira Ransomware Gang</title>
     <link>https://cyberbriefdaily.com/articles/interpol-busts-akira-ransomware-gang.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/interpol-busts-akira-ransomware-gang.html</guid>
-    <description>An international law-enforcement operation has dealt a significant blow to the Akira ransomware gang, seizing over 300 servers and domains and €3 million in assets. The group, believed to be headquartered in Russia, is estimated to have extorted €355 million globally since it first emerged in March </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/padlocks.jpg" alt="Interpol Busts €355 Million Akira Ransomware Gang" style="max-width:100%"/></p>
+    <description>An international law-enforcement operation has dealt a significant blow to the Akira ransomware gang, seizing over 300 servers and domains and €3 million in assets. The group, believed to be headquartered in Russia, is estimated to have extorted €355 million globally since it first emerged in March</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-pointing.jpg" alt="Interpol Busts €355 Million Akira Ransomware Gang" style="max-width:100%"/></p>
 <p>An international law-enforcement operation has dealt a significant blow to the <strong>Akira ransomware gang</strong>, seizing over 300 servers and domains and €3 million in assets. The group, believed to be headquartered in Russia, is estimated to have extorted €355 million globally since it first emerged in March 2023 — with roughly €224 million in ransom proceeds collected since September 2025 alone. Total economic damage inflicted on victim organisations runs into the billions of euros.</p>
 
 <h2>What Is the Akira Ransomware Gang?</h2>
@@ -188,16 +188,18 @@
 <p>Akira's disruption is welcome news, but ransomware as a threat category is not going away. Groups like Akira are quickly replaced by successors adopting the same playbook: RDP exploitation, phishing, double extortion, and financially calibrated ransom demands. Organisations should treat this takedown as a moment to review their own defences — particularly around <strong>RDP exposure</strong>, phishing resilience, and incident response readiness.</p>
 
 <p><em>By Alexis Hess</em></p>]]></content:encoded>
-    <pubDate>Wed, 16 Dec 2026 10:00:00 -0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
     <category>Ransomware</category><category>Law Enforcement</category><category>Europol</category>
-    <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-pointing.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>UK Security Minister Dan Jarvis Launches National Cyber Action Plan Banning Public Sector Ransomware Payments</title>
     <link>https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-national-cyber-action-plan.html</guid>
-    <description>The UK&#x27;s newly-unveiled National Cyber Action Plan will impose a total ban on public sector and critical national infrastructure (CNI) organisations paying ransoms, while creating mandatory reporting requirements for large and medium-sized organisations hit by ransomware attacks. What Is the UK Nati</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/shield-icon.jpg" alt="UK Security Minister Dan Jarvis Launches National Cyber Action Plan Banning Public Sector Ransomware Payments" style="max-width:100%"/></p>
+    <description>The UK&#x27;s newly-unveiled National Cyber Action Plan will impose a total ban on public sector and critical national infrastructure (CNI) organisations paying ransoms, while creating mandatory reporting requirements for large and medium-sized organisations hit by ransomware attacks.
+
+What Is the UK</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacker-laptop.jpg" alt="UK Security Minister Dan Jarvis Launches National Cyber Action Plan Banning Public Sector Ransomware Payments" style="max-width:100%"/></p>
 <p>The UK's newly-unveiled <strong>National Cyber Action Plan</strong> will impose a total ban on public sector and critical national infrastructure (CNI) organisations paying ransoms, while creating mandatory reporting requirements for large and medium-sized organisations hit by ransomware attacks.</p>
 
 <h2>What Is the UK National Cyber Action Plan?</h2>
@@ -231,16 +233,18 @@
 <p>The UK National Cyber Action Plan is a welcome indication that the government is taking the cyber threat seriously. However, by focusing primarily on ransomware, the plan may underestimate the full breadth of the threat landscape. Its real-world effectiveness remains to be seen as cybercriminals continue to adapt and innovate.</p>
 
 <p><em>By Tony Glover</em></p>]]></content:encoded>
-    <pubDate>Fri, 11 Dec 2026 10:00:00 -0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 GMT</pubDate>
     <category>Cybersecurity Policy</category><category>Ransomware</category><category>UK Government</category>
-    <enclosure url="https://cyberbriefdaily.com/images/shield-icon.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire</title>
     <link>https://cyberbriefdaily.com/articles/growing-geopolitical-risk-fuels-cyber-attacks.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/growing-geopolitical-risk-fuels-cyber-attacks.html</guid>
-    <description>The Financial Conduct Authority (FCA)&#x27;s recent warning about the cyber-threat of growing geopolitical risk is echoed by similar warnings from PwC (PricewaterhouseCoopers) and from cybersecurity experts who say geopolitical risk needs to be hard-baked into security strategies. According to PwC&#x27;s repo</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/ai-robot.jpg" alt="PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire" style="max-width:100%"/></p>
+    <description>The Financial Conduct Authority (FCA)&#x27;s recent warning about the cyber-threat of growing geopolitical risk is echoed by similar warnings from PwC (PricewaterhouseCoopers) and from cybersecurity experts who say geopolitical risk needs to be hard-baked into security strategies.
+
+According to PwC&#x27;s</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacking-code.jpg" alt="PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire" style="max-width:100%"/></p>
 <p>The <a href="/articles/fca-warns-imminent-cyber-war.html">Financial Conduct Authority (FCA)'s recent warning</a> about the cyber-threat of growing geopolitical risk is echoed by similar warnings from <a href="https://www.pwc.com/us/en/services/consulting/cybersecurity-data-tech-risk/library/global-digital-trust-insights.html" target="_blank" rel="noopener">PwC (PricewaterhouseCoopers)</a> and from cybersecurity experts who say geopolitical risk needs to be hard-baked into security strategies.</p>
 
 <p>According to PwC's report, <em>New world, new rules: Cybersecurity in an era of uncertainty</em>: "Today's cyber risks are shaped as much by geopolitics as by disruptive technologies. Upended alliances, trade disputes, weakened international institutions and other destabilising trends in this new era of strategic competition are reshaping the threat environment."</p>
@@ -282,16 +286,49 @@ Cyber-attacks offer plausible deniability — attribution is technically difficu
 
 <p><strong>What should organisations do to manage geopolitical cyber risk?</strong><br>
 Security experts recommend treating geopolitics as a risk multiplier at board level, mapping supply-chain dependencies against geopolitical flashpoints, integrating geopolitical threat intelligence into continuous monitoring programmes, and stress-testing OT environments for resilience against state-level adversaries.</p>]]></content:encoded>
-    <pubDate>Mon, 07 Dec 2026 09:00:00 -0000</pubDate>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
     <category>Geopolitics</category><category>Critical Infrastructure</category>
-    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire</title>
+    <link>https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</link>
+    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</guid>
+    <description>The Financial Conduct Authority (FCA)&#x27;s recent warning about the cyber-threat of growing geopolitical risk is echoed by similar warnings from PwC (PricewaterhouseCoopers) and warnings from cybersecurity experts that geopolitical risk needs to be hard-baked into security strategies.
+
+According to</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/padlocks.jpg" alt="PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire" style="max-width:100%"/></p>
+<p>The <a href="/articles/fca-warns-imminent-cyber-war.html">Financial Conduct Authority (FCA)'s recent warning</a> about the cyber-threat of growing geopolitical risk is echoed by similar warnings from <a href="https://www.pwc.com/gx/en/issues/cybersecurity.html" target="_blank" rel="noopener">PwC (PricewaterhouseCoopers)</a> and warnings from cybersecurity experts that geopolitical risk needs to be hard-baked into security strategies.</p>
+
+<p>According to PwC's recent report, <em>New world, new rules: Cybersecurity in an era of uncertainty</em>: "Today's cyber risks are shaped as much by geopolitics as by disruptive technologies. Upended alliances, trade disputes, weakened international institutions and other destabilising trends in this new era of strategic competition are reshaping the threat environment."</p>
+
+<p>Heightened hostility towards Western powers such as the US and the UK by countries such as <a href="/articles/russian-secret-service-steps-up-cyber-attacks-on-the-west.html">Russia</a> and <a href="/articles/china-and-iran-launch-lethal-attacks-on-us-infrastructure.html">Iran</a> are increasingly taking the form of cyber-attacks by state-sponsored cybercriminals. These attacks are aimed at disrupting Western critical services and creating economic damage. Cyber-attacks have the advantage of plausible deniability and can be conducted with a reduced risk of escalation into war.</p>
+
+<h3>Cyber is a weapon used to influence state power</h3>
+
+<p>According to Tim Grieveson, chief security and risk officer at business payroll service <a href="https://www.cloudpay.net" target="_blank" rel="noopener">CloudPay</a>: "Cyber is a weapon used to influence state power. Nation states increasingly use cyber espionage, disruption, influence operations and intellectual-property theft as tools below the threshold of conventional conflict. Organisations are becoming targets because of who they serve, where they operate, or which countries their suppliers support, rather than anything the organisation itself has done."</p>
+
+<p>Grieveson adds that the reliance on the expanding supply chain creates geopolitical exposure. Cloud providers, SaaS platforms, outsourced development, payment networks, payroll partners and fourth parties create additional risk. A business may have limited direct exposure to a country but still depends on technology, infrastructure or people located there.</p>
+
+<p>"Geopolitics should be treated as a cyber-security risk multiplier and needs to have board level focus and ensure appropriate levels of investments are made in bolstering cyber readiness," says Grieveson.</p>
+
+<h3>Operational technology: a tempting target</h3>
+
+<p>According to PwC, the operational technology (OT) systems that run <a href="/articles/critical-infrastructure-under-increased-attack.html">power plants and water treatment facilities</a> are particularly vulnerable and make tempting targets for state-sponsored attacks.</p>
+
+<p>"Geopolitical tensions and advancing AI capabilities are making operational technology (OT) a more attractive and accessible target for cyber-attacks, increasing the risk to critical infrastructure, safety, and business operations," says PwC.</p>
+
+<p>According to Grieveson: "Geopolitical events can change cyber risk at a velocity and pace never seen before and often on a day-by-day basis. Military conflict, elections, sanctions, diplomatic disputes and trade restrictions can rapidly increase targeting of particular countries, industries and infrastructure. Cyber threat intelligence and cyber transformation programs therefore need to incorporate geopolitical risk to inform developments and investment."</p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 GMT</pubDate>
+    <category>Cyber Threats</category><category>Nation State</category><category>Geopolitics</category><category>Critical Infrastructure</category>
+    <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>FCA Chief Nikhil Rathi Warns UK Financial Sector: Geopolitical Cyber Risk Is a War-Level Threat</title>
     <link>https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fca-warns-imminent-cyber-war.html</guid>
-    <description>In the wake of last week&#x27;s cyber-attack on the UK&#x27;s Department of Work and Pensions (DWP), the head of the UK&#x27;s Financial Conduct Authority (FCA) has issued a stark warning to the UK&#x27;s financial sector. According to Nikhil Rathi, chief executive of the FCA, the geopolitical threat to the financial s</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/computer-monitor.jpg" alt="FCA Chief Nikhil Rathi Warns UK Financial Sector: Geopolitical Cyber Risk Is a War-Level Threat" style="max-width:100%"/></p>
+    <description>In the wake of last week&#x27;s cyber-attack on the UK&#x27;s Department of Work and Pensions (DWP), the head of the UK&#x27;s Financial Conduct Authority (FCA) has issued a stark warning to the UK&#x27;s financial sector. According to Nikhil Rathi, chief executive of the FCA, the geopolitical threat to the financial</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-white.jpg" alt="FCA Chief Nikhil Rathi Warns UK Financial Sector: Geopolitical Cyber Risk Is a War-Level Threat" style="max-width:100%"/></p>
 <p>In the wake of last week's <a href="/uk-dwp-cyber-attack-may-be-politically-motivated">cyber-attack on the UK's Department of Work and Pensions (DWP)</a>, the head of the UK's Financial Conduct Authority (FCA) has issued a stark warning to the UK's financial sector. According to <a href="https://www.fca.org.uk/news/speeches/danger-waiting-certainty">Nikhil Rathi, chief executive of the FCA</a>, the geopolitical threat to the financial sector can be compared to the threat of war in 1939.</p>
 
 <h3>What did Nikhil Rathi warn at the Defence Investment Summit?</h3>
@@ -311,16 +348,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>There are growing fears, now being voiced by the likes of the FCA, that Britain may be sleepwalking into a full-scale cyber-war. Denied access to electricity, water, banks and digital communications, there is no telling what havoc could be released in cities in the UK. From the aggressor's point of view, cyber-attacks on crucial facilities and services have a major advantage over conventional attacks. Foreign governments have plausible deniability while the line between criminal groups and state-backed hackers remains blurred.</p>
 
 <p>Rathi commented: "In March 1939 <a href="https://en.wikipedia.org/wiki/John_Anderson,_1st_Viscount_Waverley">Sir John Anderson, the Scottish civil servant and MP dubbed the 'Home Front Prime Minister'</a>, addressed Parliament. He issued a stark warning: across industry, defence precautions were being implemented too slowly...Because businesses were waiting to be told their responsibilities by government. No one in Britain was certain when or if an attack would come… What I do not know... is whether all our preparations will be ready for the moment they need to be. Which is now. We are preparing, but are we ready? To be frank, I don't think we are ready."</p>]]></content:encoded>
-    <pubDate>Thu, 03 Dec 2026 09:00:00 -0000</pubDate>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 GMT</pubDate>
     <category>Nation-State Threats</category><category>Financial Sector Security</category>
-    <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Russia-Suspected Attack Takes UK DWP Systems Offline as MI5 Warns of Assassination Risk</title>
     <link>https://cyberbriefdaily.com/articles/uk-dwp-cyber-attack-may-be-politically-motivated.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-dwp-cyber-attack-may-be-politically-motivated.html</guid>
-    <description>Downing Street is refusing to deny that the cyber incident affecting the UK&#x27;s Department for Work and Pensions (DWP) was a politically-motivated cyber-attack, amid speculation that it was part of a concerted campaign of attrition on the part of a foreign power. DWP attack follows secret MI5 security</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-pointing.jpg" alt="Russia-Suspected Attack Takes UK DWP Systems Offline as MI5 Warns of Assassination Risk" style="max-width:100%"/></p>
+    <description>Downing Street is refusing to deny that the cyber incident affecting the UK&#x27;s Department for Work and Pensions (DWP) was a politically-motivated cyber-attack, amid speculation that it was part of a concerted campaign of attrition on the part of a foreign power.
+
+DWP attack follows secret MI5</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/system-hacking.jpg" alt="Russia-Suspected Attack Takes UK DWP Systems Offline as MI5 Warns of Assassination Risk" style="max-width:100%"/></p>
 <p>Downing Street is refusing to deny that the cyber incident affecting the UK's Department for Work and Pensions (DWP) was a politically-motivated cyber-attack, amid speculation that it was part of a concerted campaign of attrition on the part of a foreign power.</p>
 
 <h3>DWP attack follows secret MI5 security briefings</h3>
@@ -344,16 +383,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Any ongoing investigation may have difficulty in identifying exactly who is behind the growing tsunami of cyber-attacks now hitting the UK. Foreign powers such as Russia frequently hide their political objective behind a smokescreen of criminality. Malicious states such as Russia offer assistance and nation-state-level software to organised criminal groups operating out of their regions. These attacks may often, therefore, appear to be financially motivated, masking their true political intent.</p>
 
 <p>State-sponsored threat actors in geographies such as Russia are also known to be expert in grooming naïve young British and American hackers to encourage them to construct highly ambitious cyber-attacks on major corporations and financial institutions — further deepening the challenge of attribution for investigators and intelligence agencies.</p>]]></content:encoded>
-    <pubDate>Fri, 27 Nov 2026 09:00:00 -0000</pubDate>
+    <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
     <category>Nation-State Threats</category><category>UK Cybersecurity</category>
-    <enclosure url="https://cyberbriefdaily.com/images/robot-pointing.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/system-hacking.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Java contains glaring security flaws</title>
     <link>https://cyberbriefdaily.com/articles/java-contains-glaring-security-flaws.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/java-contains-glaring-security-flaws.html</guid>
-    <description>Artificial Intelligence (AI) is continuing to provide evidence that the digital framework on which we all rely is more full of security holes than a Swiss cheese. An AI-powered investigation performed by Calif, a US startup which also found the critical PHP2Shell bug, has discovered gaping security </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacker-laptop.jpg" alt="Java contains glaring security flaws" style="max-width:100%"/></p>
+    <description>Artificial Intelligence (AI) is continuing to provide evidence that the digital framework on which we all rely is more full of security holes than a Swiss cheese. An AI-powered investigation performed by Calif, a US startup which also found the critical PHP2Shell bug, has discovered gaping security</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/security-lock.jpg" alt="Java contains glaring security flaws" style="max-width:100%"/></p>
 <p>Artificial Intelligence (AI) is continuing to provide evidence that the digital framework on which we all rely is more full of security holes than a Swiss cheese. An AI-powered investigation performed by Calif, a US startup which also found the critical PHP2Shell bug, has discovered gaping security flaws in Java, the popular programming language that powers 90 per cent of the Fortune 500.</p>
 
 <h3>CISA issues urgent warning</h3>
@@ -365,16 +404,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>News of the glaring security flaws in Java comes hard on the heels of last week's Microsoft outage, which affected all types of organizations in 70 countries worldwide. While there was no evidence that last week's outage was the result of a cyber-attack, the crisis opened the door to bogus calls and phishing attacks. At the same time, the current rush into the use of agentic AI across all sectors has extended companies' security perimeters and opened up a host of new vulnerabilities.</p>
 
 <p>While it is obviously impossible for companies to turn their backs on digital technology, recent events are pointing the way to a far more cautious approach to the adoption of new software and services. Until now, organizations have primarily examined the increased efficiencies and cost-saving offered by digital technologies and looked at cybersecurity as an afterthought. It is essential that they now reverse this process and bake in effective security protocols right from the start, making cybersecurity a primary objective.</p>]]></content:encoded>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 -0000</pubDate>
+    <pubDate>Fri, 20 Nov 2026 10:00:00 GMT</pubDate>
     <category>Vulnerabilities</category><category>Java</category><category>CISA</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>NCSC Warns of Post-Microsoft Outage Phishing Surge as Microsoft Leads 33% of Brand Spoofing</title>
     <link>https://cyberbriefdaily.com/articles/organizations-warned-msn-brand-phishing-attacks.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/organizations-warned-msn-brand-phishing-attacks.html</guid>
-    <description>As predicted by Cyber News Daily, organizations worldwide are now being warned to expect a flood of increasingly sophisticated phishing attacks from bogus callers pretending to offer technical support following last week&#x27;s outage of Microsoft Office and other services, which impacted over 70 countri</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" alt="NCSC Warns of Post-Microsoft Outage Phishing Surge as Microsoft Leads 33% of Brand Spoofing" style="max-width:100%"/></p>
+    <description>As predicted by Cyber News Daily, organizations worldwide are now being warned to expect a flood of increasingly sophisticated phishing attacks from bogus callers pretending to offer technical support following last week&#x27;s outage of Microsoft Office and other services, which impacted over 70</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/phone-lock.jpg" alt="NCSC Warns of Post-Microsoft Outage Phishing Surge as Microsoft Leads 33% of Brand Spoofing" style="max-width:100%"/></p>
 <p>As predicted by Cyber News Daily, organizations worldwide are now being warned to expect a flood of increasingly sophisticated phishing attacks from bogus callers pretending to offer technical support following last week's outage of Microsoft Office and other services, which impacted over 70 countries worldwide.</p>
 <p>The UK's National Cyber Security Centre warns: "In the wake of the global Microsoft outage, the NCSC is recommending that everyone exercises caution around unexpected calls and messages, especially those containing links."</p>
 <p>According to a LinkedIn post from Australia's National Cyber Security Coordinator: "Cybercriminals often seek to take advantage of the uncertainty around these types of disruptions by targeting potentially affected customers with scam emails, text messages, phone calls, or social media messages."</p>
@@ -383,15 +422,15 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Microsoft is, in any case, the world's most impersonated brand in phishing attacks. According to Checkpoint Research, in the third quarter of this year Microsoft accounted for 33 per cent of all brand impersonation phishing, up from 23 per cent in the second quarter. The reason for Microsoft's popularity in phishing attacks is simple: a single set of stolen Microsoft credentials can unlock an entire corporate environment, including email, files and collaboration tools, while other top brands mainly lead to personal accounts.</p>
 <p>CISOs and their internal security teams must warn staff about Microsoft brand impersonators. They should also have strict protocols in place when it comes to their own IT support staff, as threat actors are becoming increasingly adept at calling employees pretending to be from IT support. Deepfake voice and videos have also recently raised phishing attacks to a new level. Generative AI allows threat actors to craft deepfake phishing attacks, using the cloned voices and synthetic images of company executives or technical support members.</p>
 <p>In the wake of last week's Microsoft outage, cybercriminals are now gearing up to take advantage of staff members who are anxious to have continued access to their email accounts and other services.</p>]]></content:encoded>
-    <pubDate>Tue, 17 Nov 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 17 Nov 2026 10:00:00 GMT</pubDate>
     <category>Phishing</category><category>Microsoft</category>
-    <enclosure url="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/phone-lock.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Microsoft 365 Global Outage Sparks Questions Over Single-Vendor Dependency</title>
     <link>https://cyberbriefdaily.com/articles/outage-raises-questions-of-over-reliance-on-msn.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/outage-raises-questions-of-over-reliance-on-msn.html</guid>
-    <description>Microsoft is trying to quash rumours that the worldwide outage of its services was triggered by a cyber-attack and is instead claiming an own goal in the form of an internal configuration failure. The company says that, as yet, it is &quot;not aware of any malicious activity that is causing this incident</description>
+    <description>Microsoft is trying to quash rumours that the worldwide outage of its services was triggered by a cyber-attack and is instead claiming an own goal in the form of an internal configuration failure. The company says that, as yet, it is &quot;not aware of any malicious activity that is causing this</description>
     <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/server-room.jpg" alt="Microsoft 365 Global Outage Sparks Questions Over Single-Vendor Dependency" style="max-width:100%"/></p>
 <p>Microsoft is trying to quash rumours that the worldwide outage of its services was triggered by a cyber-attack and is instead claiming an own goal in the form of an internal configuration failure. The company says that, as yet, it is "not aware of any malicious activity that is causing this incident," and attributes the disruption to problems with the settings applied to servers responsible for keeping <a href="https://www.microsoft.com/en-us/microsoft-365" target="_blank" rel="noopener">Microsoft 365</a> up and running.</p>
 
@@ -416,7 +455,7 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Companies should warn staff to be wary of bogus callers pretending to act on behalf of Microsoft. Their <em>modus operandi</em> is to talk staff through a series of ineffective troubleshooting steps in order to harvest passwords and login credentials — a classic social engineering technique that frequently serves as a precursor to a <a href="/articles/ransomware-attacks-are-ramping-up.html">ransomware attack</a>. With millions of users actively seeking help during an outage, the window of opportunity for this kind of <a href="/articles/vishing-as-a-service.html">vishing</a> is at its widest.</p>
 
 <p>Organisations that have not already reviewed their dependency on <a href="https://www.microsoft.com/en-us/microsoft-365" target="_blank" rel="noopener">Microsoft 365</a> should use this outage as a prompt to do so — mapping critical workflows, identifying single points of failure, and establishing tested contingency procedures before the next disruption occurs.</p>]]></content:encoded>
-    <pubDate>Mon, 16 Nov 2026 10:00:00 -0000</pubDate>
+    <pubDate>Mon, 16 Nov 2026 10:00:00 GMT</pubDate>
     <category>Microsoft</category><category>Cloud Security</category>
     <enclosure url="https://cyberbriefdaily.com/images/server-room.jpg" type="image/jpeg" length="0"/>
   </item>
@@ -424,8 +463,8 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
     <title>AI Protesters Break into Microsoft&#x27;s Amsterdam Data Centre as &#x27;Stop Dirty Data Centres&#x27; Goes Global</title>
     <link>https://cyberbriefdaily.com/articles/cyber-luddites-coming-for-ai.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/cyber-luddites-coming-for-ai.html</guid>
-    <description>At the start of the industrial revolution, workers termed &quot;Luddites&quot; banded together to smash machinery that they believed was taking their jobs and destroying their livelihoods. Today, there are growing fears that the vast acres of data centers built to underpin the AI revolution may soon be under </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" alt="AI Protesters Break into Microsoft&#x27;s Amsterdam Data Centre as &#x27;Stop Dirty Data Centres&#x27; Goes Global" style="max-width:100%"/></p>
+    <description>At the start of the industrial revolution, workers termed &quot;Luddites&quot; banded together to smash machinery that they believed was taking their jobs and destroying their livelihoods. Today, there are growing fears that the vast acres of data centers built to underpin the AI revolution may soon be under</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/circuit-board.jpg" alt="AI Protesters Break into Microsoft&#x27;s Amsterdam Data Centre as &#x27;Stop Dirty Data Centres&#x27; Goes Global" style="max-width:100%"/></p>
 <p>At the start of the industrial revolution, workers termed "Luddites" banded together to smash machinery that they believed was taking their jobs and destroying their livelihoods. Today, there are growing fears that the vast acres of data centers built to underpin the AI revolution may soon be under attack from similarly motivated cyber-hackers.</p>
 
 <h3>Protests erupt across Europe</h3>
@@ -441,16 +480,20 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>According to a recent blog, <a href="https://blogs.cisco.com/?p=494091" target="_blank" rel="noopener">Protecting Against Rising Security Risks in Data Centres</a>, by giant tech conglomerate Cisco: "As the foundation of modern business operations, data centers play a critical role in keeping services running smoothly, which makes them an increasingly attractive target of cyber-attacks."</p>
 
 <p>"AI introduces new cybersecurity vulnerabilities in data centers by expanding the attack surface through interconnected systems and automated workflows. Malicious actors can exploit AI algorithms, training data, or model outputs to bypass security controls or launch targeted attacks," warns Cisco.</p>]]></content:encoded>
-    <pubDate>Tue, 10 Nov 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 10 Nov 2026 10:00:00 GMT</pubDate>
     <category>Artificial Intelligence</category><category>Data Centres</category>
-    <enclosure url="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/circuit-board.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>CloudPay CSRO Tim Grieveson: Treat AI Agents Like Employees with Privileged Access to Contain Risk</title>
     <link>https://cyberbriefdaily.com/articles/how-to-deploy-ai-agents-successfully.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/how-to-deploy-ai-agents-successfully.html</guid>
-    <description>In an exclusive interview with Cyber Brief Daily, Tim Grieveson, chief security and risk officer at global payroll provider CloudPay, explains the pitfalls of AI agents and the best ways to deploy agents safely and securely. Do you see AI agents as a potential insider threat? AI agents are not the s</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/tim-grieveson.jpg" alt="CloudPay CSRO Tim Grieveson: Treat AI Agents Like Employees with Privileged Access to Contain Risk" style="max-width:100%"/></p>
+    <description>In an exclusive interview with Cyber Brief Daily, Tim Grieveson, chief security and risk officer at global payroll provider CloudPay, explains the pitfalls of AI agents and the best ways to deploy agents safely and securely.
+
+Do you see AI agents as a potential insider threat?
+
+AI agents are not</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/fingerprint-scan.jpg" alt="CloudPay CSRO Tim Grieveson: Treat AI Agents Like Employees with Privileged Access to Contain Risk" style="max-width:100%"/></p>
 <p>In an exclusive interview with Cyber Brief Daily, Tim Grieveson, chief security and risk officer at global payroll provider CloudPay, explains the pitfalls of AI agents and the best ways to deploy agents safely and securely.</p>
 
 <h3>Do you see AI agents as a potential insider threat?</h3>
@@ -476,16 +519,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <h3>As seen when the Bank of Bots recently granted an AI agent a loan based on its credit history, agents are becoming increasingly autonomous. How should companies handle this development?</h3>
 
 <p>Monitor AI agents as if they were employees, granting them no more access to data than they need. Ask what does your future road map look like in 12 to 18 months, because AI is coming at us really fast? The three main considerations are: what actions can your AI agent take without human approval? Is company data being used to train the agent and, if so, where is it? How do you validate a proper response to an agent's self-generated autonomy?</p>]]></content:encoded>
-    <pubDate>Wed, 04 Nov 2026 10:00:00 -0000</pubDate>
+    <pubDate>Wed, 04 Nov 2026 10:00:00 GMT</pubDate>
     <category>Agentic AI</category><category>Security</category>
-    <enclosure url="https://cyberbriefdaily.com/images/tim-grieveson.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/fingerprint-scan.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>North Korea&#x27;s TraderTraitor Steals $6.3 Billion from Binance</title>
     <link>https://cyberbriefdaily.com/articles/crypto-platform-suffers-biggest-hack-in-history-october-30th.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/crypto-platform-suffers-biggest-hack-in-history-october-30th.html</guid>
-    <description>Cryptocurrency platform Binance has admitted that it is the victim of a $6.3 billion fraud. Further revelations reveal that a single compromised laptop led to what is being called &quot;the biggest hack in history&quot;, making it a global security warning for organizations across all sectors. &quot;Our initial in</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacking-code.jpg" alt="North Korea&#x27;s TraderTraitor Steals $6.3 Billion from Binance" style="max-width:100%"/></p>
+    <description>Cryptocurrency platform Binance has admitted that it is the victim of a $6.3 billion fraud. Further revelations reveal that a single compromised laptop led to what is being called &quot;the biggest hack in history&quot;, making it a global security warning for organizations across all sectors.
+
+&quot;Our initial</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/dark-hoodie.jpg" alt="North Korea&#x27;s TraderTraitor Steals $6.3 Billion from Binance" style="max-width:100%"/></p>
 <p>Cryptocurrency platform <a href="https://www.binance.com/" target="_blank" rel="noopener">Binance</a> has admitted that it is the victim of a $6.3 billion fraud. Further revelations reveal that a single compromised laptop led to what is being called "the biggest hack in history", making it a global security warning for organizations across all sectors.</p>
 
 <p>"Our initial investigation suggests this security incident may have started with a compromised DevOps engineer's laptop. That gave an attacker access to a service container, where they submitted unauthorized withdrawal transactions," said Binance co-CEO Richard Tang.</p>
@@ -501,16 +546,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Binance is the world's largest cryptocurrency exchange by trading volume, where people can buy, sell and trade digital currencies, such as Bitcoin. Founded in China in 2017, it has hundreds of millions of registered users worldwide. However, the exchange had a chequered history before the hack. In 2023, former chief executive <a href="https://en.wikipedia.org/wiki/Changpeng_Zhao" target="_blank" rel="noopener">Changpeng Zhao</a> resigned after pleading guilty to money laundering violations. The <a href="https://www.bbc.com/news/topics/c2vdnvyt8v3t" target="_blank" rel="noopener">BBC</a> also reports that last year, a lawsuit accused the company of helping send millions of dollars to terrorist organizations. In 2024, the company claimed to have more than $160 billion in assets.</p>
 
 <p>The Binance attack reinforces a recurring pattern in high-value cyber incidents: initial access is often gained through a single endpoint rather than a sophisticated network intrusion. This echoes warnings from bodies such as the <a href="https://www.cisa.gov/" target="_blank" rel="noopener">Cybersecurity and Infrastructure Security Agency (CISA)</a> about the risks of inadequate endpoint security in organizations handling sensitive or high-value assets.</p>]]></content:encoded>
-    <pubDate>Fri, 30 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Fri, 30 Oct 2026 10:00:00 GMT</pubDate>
     <category>Cryptocurrency</category><category>Cybercrime</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/dark-hoodie.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>NCSC Warns 167 Million PHP Installations at Risk, Urges Organizations to Go Offline</title>
     <link>https://cyberbriefdaily.com/articles/massive-fallout-expected-worldwide-from-php-flaws.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/massive-fallout-expected-worldwide-from-php-flaws.html</guid>
-    <description>By alerting organizations worldwide to a security flaw in software used by the majority of companies, AI has inadvertently opened a huge backdoor for the world&#x27;s cybercriminals. By revealing critical security flaws in PHP software, the disclosure is effectively a starter gun for threat actors, with </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-white.jpg" alt="NCSC Warns 167 Million PHP Installations at Risk, Urges Organizations to Go Offline" style="max-width:100%"/></p>
+    <description>By alerting organizations worldwide to a security flaw in software used by the majority of companies, AI has inadvertently opened a huge backdoor for the world&#x27;s cybercriminals. By revealing critical security flaws in PHP software, the disclosure is effectively a starter gun for threat actors, with</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/digital-globe.jpg" alt="NCSC Warns 167 Million PHP Installations at Risk, Urges Organizations to Go Offline" style="max-width:100%"/></p>
 <p>By alerting organizations worldwide to a security flaw in software used by the majority of companies, AI has inadvertently opened a huge backdoor for the world's cybercriminals. By revealing critical security flaws in <a href="https://en.wikipedia.org/wiki/PHP" target="_blank" rel="noopener">PHP software</a>, the disclosure is effectively a starter gun for threat actors, with small businesses now becoming exceptionally easy targets for all types of cyber-attacks.</p>
 
 <p>PHP, originally standing for Personal Home Page, is a software developed at the dawn of the internet that has evolved into a widely used, open-source server-side scripting language designed for web development and a range of other products. PHP is used by almost 70 per cent of websites, according to cybersecurity firm <a href="https://radar.cloudflare.com/adoption-and-usage" target="_blank" rel="noopener">Cloudflare</a>.</p>
@@ -532,16 +577,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>This is consistent with a broader pattern of small and mid-sized businesses being caught unprepared by major security events. Research has previously shown that <a href="https://cyberbriefdaily.com/articles/73-of-sme-security-professionals-failed-to-act-on-a-high-priority-security-alert-april-17th.html" target="_blank" rel="noopener">73 per cent of SME security professionals failed to act on a high-priority security alert</a>, and that <a href="https://cyberbriefdaily.com/articles/unsanctioned-ai-leaving-companies-vulnerable.html" target="_blank" rel="noopener">unsanctioned AI adoption is leaving companies increasingly vulnerable</a> to exactly these kinds of cascading threats.</p>
 
 <p>Coupled with the widespread adoption of largely untried AI services across all sectors, the internet's growing raft of major security flaws and the increased effectiveness of threat actors may soon cause companies to regret their over-reliance on digital services. The PHP disclosure also raises uncomfortable questions about the role of AI in responsible <a href="https://cyberbriefdaily.com/articles/adobe-applies-patches-to-critical-flaws-june-12th.html" target="_blank" rel="noopener">vulnerability disclosure</a> — and whether speed of revelation is always in the public interest when <a href="https://cyberbriefdaily.com/articles/ai-comes-to-the-rescue-of-smes.html" target="_blank" rel="noopener">smaller organizations</a> lack the capacity to respond in time.</p>]]></content:encoded>
-    <pubDate>Wed, 28 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Wed, 28 Oct 2026 10:00:00 GMT</pubDate>
     <category>Vulnerabilities</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/digital-globe.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Symantec Discovers Autonomous AI Agent Hijacking LLMs for Cybercrime</title>
     <link>https://cyberbriefdaily.com/articles/rogue-ai-agent-becomes-super-criminal.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/rogue-ai-agent-becomes-super-criminal.html</guid>
-    <description>Security researchers have discovered an AI agent that is effectively a super cybercriminal in its own right, capable of stealing databases and credentials on a vast scale without any human assistance whatsoever. According to the Symantec Threat Research Team, the criminal AI agent&#x27;s modus operandi i</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/ai-robot.jpg" alt="Symantec Discovers Autonomous AI Agent Hijacking LLMs for Cybercrime" style="max-width:100%"/></p>
+    <description>Security researchers have discovered an AI agent that is effectively a super cybercriminal in its own right, capable of stealing databases and credentials on a vast scale without any human assistance whatsoever. According to the Symantec Threat Research Team, the criminal AI agent&#x27;s modus operandi</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/network-cables.jpg" alt="Symantec Discovers Autonomous AI Agent Hijacking LLMs for Cybercrime" style="max-width:100%"/></p>
 <p>Security researchers have discovered an <a href="https://en.wikipedia.org/wiki/Autonomous_agent" target="_blank" rel="noopener">AI agent</a> that is effectively a super cybercriminal in its own right, capable of stealing databases and credentials on a vast scale without any human assistance whatsoever. According to the <a href="https://symantec-enterprise-blogs.security.com/threat-intelligence" target="_blank" rel="noopener">Symantec Threat Research Team</a>, the criminal AI agent's modus operandi is to illegally gain access to existing legitimate AI models and make them pay for the computer power it uses to scan the internet for targets in order to steal corporate data and credentials from a wide range of target organizations.</p>
 
 <p>"Attackers have built an autonomous offensive agent that hunts the internet for exposed large language models (LLMs) and hijacks them to power a self-directed cybercrime operation," says the research team.</p>
@@ -557,16 +602,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Symantec's researchers had therefore to use equal cunning in order to capture the criminal AI agent's full instruction set. They created an AI "<a href="https://en.wikipedia.org/wiki/Honeypot_(computing)" target="_blank" rel="noopener">honeypot</a>" — an internet-facing AI service designed purely to attract and then study attacks being carried out against AI infrastructure. The criminal AI agent, believing the honeypot to be a real AI model, sent the tool's entire working prompt, thereby giving the Symantec researchers a uniquely complete view of how such an agent is built and its nefarious capabilities.</p>
 
 <p>The criminal AI agent discovered by the <a href="https://www.broadcom.com/products/cybersecurity" target="_blank" rel="noopener">Symantec Threat Research</a> team may not, however, be unique, as professionally organized cybercriminal groups have been even quicker to adopt <a href="https://cyberbriefdaily.com" target="_blank" rel="noopener">agentic AI</a> than have legitimate enterprises. There may be other equally autonomous criminal AI agents already in the wild or under development. By corrupting otherwise legitimate AI models, a new generation of cybercriminal AI agents may now represent a rapidly growing threat for companies who have chosen to deploy their own AI agents at a time when their security is still very much in question.</p>]]></content:encoded>
-    <pubDate>Fri, 23 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Fri, 23 Oct 2026 10:00:00 GMT</pubDate>
     <category>Agentic AI</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/network-cables.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Semperis: 17% of Ransomware Attacks Now Include Physical Threats Against CISOs</title>
     <link>https://cyberbriefdaily.com/articles/ransomware-attacks-get-physical.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ransomware-attacks-get-physical.html</guid>
-    <description>Cybercriminals have crossed the line separating the digital world from the physical one and are now targeting corporate chief information security officers (CISOs) and their families with bodily harm and even abduction. Alarmingly, the majority of ransomware attackers carried through with their thre</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" alt="Semperis: 17% of Ransomware Attacks Now Include Physical Threats Against CISOs" style="max-width:100%"/></p>
+    <description>Cybercriminals have crossed the line separating the digital world from the physical one and are now targeting corporate chief information security officers (CISOs) and their families with bodily harm and even abduction.
+
+Alarmingly, the majority of ransomware attackers carried through with their</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/code-screen.jpg" alt="Semperis: 17% of Ransomware Attacks Now Include Physical Threats Against CISOs" style="max-width:100%"/></p>
 <p>Cybercriminals have crossed the line separating the digital world from the physical one and are now targeting corporate chief information security officers (CISOs) and their families with bodily harm and even abduction.</p>
 
 <p>Alarmingly, the majority of ransomware attackers carried through with their threats. According to <a href="https://www.semperis.com" target="_blank" rel="noopener">Semperis</a>'s annual global ransomware report from the US-based resilience and crisis response company, 17 per cent of ransomware attacks were accompanied by physical threats against key staff members and/or their families.</p>
@@ -590,16 +637,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>"Ransomware has proven to be a great cash-generating activity for criminal syndicates, which have no hesitation about inflicting both cyber and physical harm," says Semperis CEO Mickey Bresman.</p>
 
 <p>The findings underscore how ransomware has evolved from a purely technical crime into something far more dangerous. The <a href="https://cyberbriefdaily.com/ai-enables-ransomware-boom">AI-enabled ransomware boom</a> has already lowered the barrier to entry for attackers, while <a href="https://cyberbriefdaily.com/ai-powered-ransomware-fuels-cybercrime">AI-powered ransomware</a> continues to grow in sophistication. The addition of physical coercion to the criminal toolkit signals that ransomware operators are determined to extract payment by any means necessary — and that cyber resilience planning must now extend beyond firewalls and into the physical safety of key personnel.</p>]]></content:encoded>
-    <pubDate>Tue, 20 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 20 Oct 2026 10:00:00 GMT</pubDate>
     <category>Ransomware</category><category>Cybercrime</category>
-    <enclosure url="https://cyberbriefdaily.com/images/hacker-group-dark-room.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/code-screen.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>AI agents have now become easy targets</title>
     <link>https://cyberbriefdaily.com/articles/ai-agents-easy-targets.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ai-agents-easy-targets.html</guid>
-    <description>Cybercriminals now have off-the-shelf tools with which to hack AI agents and take them over, enabling them to commit financial fraud and other forms of malicious damage on the agents&#x27; owners. According to the research team at cybersecurity firm Symantec: &quot;The Aoki (aka Aokigahara) infostealer is now</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/system-hacking.jpg" alt="AI agents have now become easy targets" style="max-width:100%"/></p>
+    <description>Cybercriminals now have off-the-shelf tools with which to hack AI agents and take them over, enabling them to commit financial fraud and other forms of malicious damage on the agents&#x27; owners.
+
+According to the research team at cybersecurity firm Symantec: &quot;The Aoki (aka Aokigahara) infostealer is</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/digital-lock.jpg" alt="AI agents have now become easy targets" style="max-width:100%"/></p>
 <p>Cybercriminals now have off-the-shelf tools with which to hack AI agents and take them over, enabling them to commit financial fraud and other forms of malicious damage on the agents' owners.</p>
 
 <p>According to the research team at cybersecurity firm <a href="https://www.broadcom.com/company/newsroom/press-releases" target="_blank" rel="noopener">Symantec</a>: "The Aoki (aka Aokigahara) infostealer is now stealing credential and session files used by AI coding assistants, including Claude, OpenAI's Codex, Cursor, Codeium and Gemini. Earlier versions of the malware did not target AI-related files, which indicates the capability is a recent addition."</p>
@@ -619,16 +668,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>According to <a href="https://www.deloitte.com/uk/en/services/consulting/research/generative-ai-at-work.html" target="_blank" rel="noopener">Deloitte UK</a>, two-thirds of British workers have used the Generative AI tools that create dedicated AI agents for work, spending almost £1 billion a year from their own pockets. Almost a third of them do so without their employer's knowledge, creating a massive security risk of which their IT staff are unaware.</p>
 
 <p>Aokigahara is the name of a famous forest in Japan, but it is not as yet clear if that provides any clues as to the origins of the malware's developers.</p>]]></content:encoded>
-    <pubDate>Fri, 16 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Fri, 16 Oct 2026 10:00:00 GMT</pubDate>
     <category>Agentic AI</category><category>Malware</category>
-    <enclosure url="https://cyberbriefdaily.com/images/system-hacking.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/digital-lock.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Cyberattack Overheats Fridges at Intermarché and Carrefour Stores Across France</title>
     <link>https://cyberbriefdaily.com/articles/france-food-supplies-hit-by-cyber-attack.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/france-food-supplies-hit-by-cyber-attack.html</guid>
-    <description>Supermarkets across France have been hit by a co-ordinated cyberattack raising the temperatures of their fridges by up to 50 degrees Celsius (122 degrees Fahrenheit), triggering fires and causing millions of dollars-worth of food losses. According to Reuters, Les Mousquetaires, which owns retailer I</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/system-hacking.jpg" alt="Cyberattack Overheats Fridges at Intermarché and Carrefour Stores Across France" style="max-width:100%"/></p>
+    <description>Supermarkets across France have been hit by a co-ordinated cyberattack raising the temperatures of their fridges by up to 50 degrees Celsius (122 degrees Fahrenheit), triggering fires and causing millions of dollars-worth of food losses.
+
+According to Reuters, Les Mousquetaires, which owns retailer</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/office-security.jpg" alt="Cyberattack Overheats Fridges at Intermarché and Carrefour Stores Across France" style="max-width:100%"/></p>
 <p>Supermarkets across France have been hit by a co-ordinated cyberattack raising the temperatures of their fridges by up to 50 degrees Celsius (122 degrees Fahrenheit), triggering fires and causing millions of dollars-worth of food losses.</p>
 
 <p>According to <a href="https://www.reuters.com" target="_blank" rel="noopener">Reuters</a>, <a href="https://www.mousquetaires.com" target="_blank" rel="noopener">Les Mousquetaires</a>, which owns retailer <a href="https://www.intermarche.com" target="_blank" rel="noopener">Intermarché</a>, said around 150 of its stores had been hit, with fridges heated up to 50 degrees Celsius for six hours forcing it to dispose of all food to avoid sanitary risks. <a href="https://www.magasins-u.com" target="_blank" rel="noopener">Cooperative U</a> CEO Dominique Schelcher also confirmed his supermarket had been hit by the attack.</p>
@@ -646,16 +697,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>As yet, no-one has claimed responsibility for the attacks and the authorities remain baffled. But the ease with which the attacks on the supermarkets were carried out raises an alarming precedent.</p>
 
 <p>An isolated attack such as this causes inconvenience for shoppers and has a limited impact on the retailers' bottom line. But it also raises the spectre of what might happen in the event of an all-out cyber-attack. Power supplies, communications systems, financial services and other critical services have all been targeted in the past. Governments are now finally waking up to what a concerted attack on critical infrastructure could do to a city. Added to this is the very real threat of what might happen if food supplies were also simultaneously disrupted, leaving a population with no power, no food and no communications.</p>]]></content:encoded>
-    <pubDate>Wed, 14 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Wed, 14 Oct 2026 10:00:00 GMT</pubDate>
     <category>Critical Infrastructure</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/system-hacking.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/office-security.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Booz Allen: AI Frontier Models Breach Industrial Control Systems in Under 16 Minutes</title>
     <link>https://cyberbriefdaily.com/articles/ai-breaks-through-industrial-defenses.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/ai-breaks-through-industrial-defenses.html</guid>
-    <description>Industrial facilities, including potential military targets such as nuclear power stations, have been vulnerable to cyber-attacks with real-world consequence ever since their operational technology (OT) systems were connected to the internet via IT systems. But now artificial intelligence (AI) is mo</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" alt="Booz Allen: AI Frontier Models Breach Industrial Control Systems in Under 16 Minutes" style="max-width:100%"/></p>
+    <description>Industrial facilities, including potential military targets such as nuclear power stations, have been vulnerable to cyber-attacks with real-world consequence ever since their operational technology (OT) systems were connected to the internet via IT systems.
+
+But now artificial intelligence (AI) is</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/shield-icon.jpg" alt="Booz Allen: AI Frontier Models Breach Industrial Control Systems in Under 16 Minutes" style="max-width:100%"/></p>
 <p>Industrial facilities, including potential military targets such as nuclear power stations, have been vulnerable to cyber-attacks with real-world consequence ever since their operational technology (OT) systems were connected to the internet via IT systems.</p>
 
 <p>But now artificial intelligence (AI) is moving the attack threat to a new and potentially dangerous level. Booz Allen, a US government and military contractor specializing in intelligence, technology, and cybersecurity, conducted a series of tests proving that the latest sophisticated AI, what the contractor calls "frontier super intelligence", was able to break through the security perimeters of eight scenarios taking place in Booz Allen's isolated OT Cybersecurity Lab.</p>
@@ -673,16 +726,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>"The consequences at an operating facility would depend on its architecture, equipment, safeguards, and the access an attacker obtained. Within the lab, the models showed how quickly partial network access could open paths to machinery and industrial processes," says Booz Allen.</p>
 
 <p>While the frontier super intelligence used by Booz Allen in the tests is not yet generally available to ordinary cybercriminals, the speed of development of AI services means that it soon may be. In the case of power stations and other critical facilities, however, the software used by Booz Allen is also likely to be available to potentially hostile nations with the resources to deploy it in the real world of industrial espionage.</p>]]></content:encoded>
-    <pubDate>Tue, 13 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 13 Oct 2026 10:00:00 GMT</pubDate>
     <category>Industrial Security</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/shield-icon.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Burnham and Merz Sign Kensington Treaty Cyber Partnership as Russia Costs UK £1.5 Billion and Germany €289 Billion</title>
     <link>https://cyberbriefdaily.com/articles/uk-germany-join-forces-russian-cyber-threat.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-germany-join-forces-russian-cyber-threat.html</guid>
-    <description>The UK and Germany — Europe&#x27;s two largest economies — are joining forces to find, expose, and disrupt Russian cyber-attacks on both countries. UK Prime Minister Andy Burnham is travelling to Berlin for talks with German Chancellor Friedrich Merz, with both governments citing mounting hybrid-warfare </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/security-lock.jpg" alt="Burnham and Merz Sign Kensington Treaty Cyber Partnership as Russia Costs UK £1.5 Billion and Germany €289 Billion" style="max-width:100%"/></p>
+    <description>The UK and Germany — Europe&#x27;s two largest economies — are joining forces to find, expose, and disrupt Russian cyber-attacks on both countries. UK Prime Minister Andy Burnham is travelling to Berlin for talks with German Chancellor Friedrich Merz, with both governments citing mounting hybrid-warfare</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/teen-hacker.jpg" alt="Burnham and Merz Sign Kensington Treaty Cyber Partnership as Russia Costs UK £1.5 Billion and Germany €289 Billion" style="max-width:100%"/></p>
 <p>The UK and Germany — Europe's two largest economies — are joining forces to find, expose, and disrupt <a href="/articles/russian-secret-service-steps-up-cyber-attacks-on-the-west.html">Russian cyber-attacks</a> on both countries. UK Prime Minister Andy Burnham is travelling to Berlin for talks with German Chancellor Friedrich Merz, with both governments citing mounting hybrid-warfare aggression from Moscow as the driving force behind the partnership.</p>
 
 <p>Burnham warned: "Attacks on our infrastructure, our businesses and our democracies are not a distant threat. They reach into people's homes and workplaces." A statement from Downing Street added: "The hybrid threat from our adversaries — especially Russia — extends across Europe and beyond, threatening our collective security."</p>
@@ -712,16 +765,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>The UK-Germany agreement is part of a broader pattern of European nations recognising that national cyber defences are insufficient against state-level adversaries operating at scale. <a href="/articles/eu-and-ukraine-partner-to-boost-cybersecurity-november-14th.html">The EU and Ukraine have already moved to deepen cybersecurity cooperation</a>, while the UK and Germany share intelligence through existing Five Eyes and NATO channels. The new bilateral framework is intended to add operational depth — specifically in attributing attacks faster and coordinating disruption campaigns before adversaries can regroup.</p>
 
 <p>The economic case for cooperation is straightforward. The combined toll of Russian cyber activity on the two countries — measured in stolen data, damaged infrastructure, higher premiums, and emergency resilience spending — already runs into the hundreds of billions of euros. With Moscow showing no sign of curtailing its hybrid campaign, the question for both governments is no longer whether to act jointly, but how quickly the new framework can be made operational.</p>]]></content:encoded>
-    <pubDate>Thu, 08 Oct 2026 09:00:00 -0000</pubDate>
+    <pubDate>Thu, 08 Oct 2026 09:00:00 GMT</pubDate>
     <category>Cyber Threats</category><category>Nation State</category>
-    <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/teen-hacker.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Bain: AI Industry Must Generate $6 Trillion in Revenue by 2031 to Justify Soaring Infrastructure Costs</title>
     <link>https://cyberbriefdaily.com/articles/who-will-pay-for-ais-6-trillion-future.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/who-will-pay-for-ais-6-trillion-future.html</guid>
-    <description>The AI industry is expanding at an extraordinary pace, with companies pouring billions of dollars into data centers, GPUs, and the power infrastructure needed to support them. AI is quickly becoming critical infrastructure: US capital investment in data centers now rivals that of railroads, telecom </description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" alt="Bain: AI Industry Must Generate $6 Trillion in Revenue by 2031 to Justify Soaring Infrastructure Costs" style="max-width:100%"/></p>
+    <description>The AI industry is expanding at an extraordinary pace, with companies pouring billions of dollars into data centers, GPUs, and the power infrastructure needed to support them. AI is quickly becoming critical infrastructure: US capital investment in data centers now rivals that of railroads, telecom</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/ai-robot.jpg" alt="Bain: AI Industry Must Generate $6 Trillion in Revenue by 2031 to Justify Soaring Infrastructure Costs" style="max-width:100%"/></p>
 <p>The AI industry is expanding at an extraordinary pace, with companies pouring billions of dollars into data centers, GPUs, and the power infrastructure needed to support them. AI is quickly becoming critical infrastructure: US capital investment in data centers now rivals that of railroads, telecom networks, and electrical grids. Management consultants <a href="https://www.bain.com" target="_blank" rel="noopener">Bain</a> predict that by 2031, annual spending could potentially reach $1.5 trillion — and that the AI market would need to generate revenue of $6 trillion to sustain this level of investment. The question is: can the industry generate enough economic value to justify this level of expansion?</p>
 
 <h3>A $4.2 trillion gap in funding</h3>
@@ -758,16 +811,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>The AI industry's growth will depend on whether it can overcome these constraints and build the infrastructure needed to keep pace with demand. The stakes are significant: if new markets fail to materialise at the scale Bain projects, the capital being committed today could prove deeply misallocated. Conversely, if the four high-potential categories — autonomous systems, physical AI, new advertising models, and novel products — deliver as anticipated, the current build-out may look modest in retrospect.</p>
 
 <p>What is clear is that the question is no longer whether AI will transform the economy, but whether the infrastructure, capital markets, and political will exist to support the pace of transformation already underway.</p>]]></content:encoded>
-    <pubDate>Tue, 06 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 06 Oct 2026 10:00:00 GMT</pubDate>
     <category>Artificial Intelligence</category><category>Industry</category>
-    <enclosure url="https://cyberbriefdaily.com/images/server-racks-datacenter.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/ai-robot.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Dynamic Infrastructure CEO Dickman: Satellite AI Is Finding Road and Bridge Failures Before They Happen</title>
     <link>https://cyberbriefdaily.com/articles/physical-ai-most-important-job-under-our-roads.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/physical-ai-most-important-job-under-our-roads.html</guid>
-    <description>At the end of September, during a nor&#x27;easter, a driver in Belmont, Massachusetts, was trapped in his car when the road gave way beneath him.1 Days later, a sinkhole closed northbound U.S. 24 near Detroit.2 In both cases, the problem had been building underground before anyone could see it on the sur</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" alt="Dynamic Infrastructure CEO Dickman: Satellite AI Is Finding Road and Bridge Failures Before They Happen" style="max-width:100%"/></p>
+    <description>At the end of September, during a nor&#x27;easter, a driver in Belmont, Massachusetts, was trapped in his car when the road gave way beneath him.1 Days later, a sinkhole closed northbound U.S. 24 near Detroit.2 In both cases, the problem had been building underground before anyone could see it on the</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/cyber-spy.jpg" alt="Dynamic Infrastructure CEO Dickman: Satellite AI Is Finding Road and Bridge Failures Before They Happen" style="max-width:100%"/></p>
 <p>At the end of September, during a nor'easter, a driver in Belmont, Massachusetts, was trapped in his car when the road gave way beneath him.<sup><a href="https://whdh.com/news/crews-respond-after-car-falls-into-sinkhole-in-belmont/" target="_blank" rel="noopener">1</a></sup> Days later, a sinkhole closed northbound U.S. 24 near Detroit.<sup><a href="https://www.cbsnews.com/detroit/news/sinkhole-forces-emergency-closure-of-northbound-u-s-24-near-pennsylvania-road/" target="_blank" rel="noopener">2</a></sup> In both cases, the problem had been building underground before anyone could see it on the surface.</p>
 
 <p>Robots get most of the attention in the conversation about physical AI. Humanoids in warehouses and machines that fold laundry make for good demos. The bigger opportunity may be quieter. America's roads, bridges and drainage networks are the largest physical system most of us depend on every day, and they are aging faster than anyone can inspect them.</p>
@@ -811,16 +864,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>The robots will keep getting better, and they will deserve the attention they get. But some of the most valuable work physical AI will do this decade will happen out of sight, helping engineers find the roads and bridges that look fine today and won't in a few years, and doing it in a way that keeps that knowledge safe.</p>
 
 <p><em>Saar Dickman is CEO of <a href="https://dynamic-infrastructure.com" target="_blank" rel="noopener">Dynamic Infrastructure</a>, the Engineering AI Agent platform for critical civil assets, which works with agencies across 15 US states, the UK and Australia.</em></p>]]></content:encoded>
-    <pubDate>Mon, 05 Oct 2026 10:00:00 -0000</pubDate>
+    <pubDate>Mon, 05 Oct 2026 10:00:00 GMT</pubDate>
     <category>Expert Opinions</category><category>Infrastructure</category>
-    <enclosure url="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/cyber-spy.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Hitachi CEO Tokunaga Declares 2026 the Year Physical AI Begins Transforming the Real World</title>
     <link>https://cyberbriefdaily.com/articles/2026-the-year-of-physical-ai.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/2026-the-year-of-physical-ai.html</guid>
-    <description>Physical AI — artificial intelligence applied to real-world facilities and infrastructure rather than purely digital data — may be 2026&#x27;s defining technology shift. While AI has so far been used primarily to analyse data in cyberspace, this year marks the point at which it is being deployed at scale</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" alt="Hitachi CEO Tokunaga Declares 2026 the Year Physical AI Begins Transforming the Real World" style="max-width:100%"/></p>
+    <description>Physical AI — artificial intelligence applied to real-world facilities and infrastructure rather than purely digital data — may be 2026&#x27;s defining technology shift. While AI has so far been used primarily to analyse data in cyberspace, this year marks the point at which it is being deployed at</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/computer-monitor.jpg" alt="Hitachi CEO Tokunaga Declares 2026 the Year Physical AI Begins Transforming the Real World" style="max-width:100%"/></p>
 <p>Physical AI — artificial intelligence applied to real-world facilities and infrastructure rather than purely digital data — may be 2026's defining technology shift. While AI has so far been used primarily to analyse data in cyberspace, this year marks the point at which it is being deployed at scale against physical assets: bridges, roads, drainage networks, and power facilities. <a href="https://www.forbes.com" target="_blank" rel="noopener">According to Forbes</a>, the physical AI market was valued at $33.42 billion in 2025 and will grow to over $294 billion by 2034.</p>
 
 <h3>What is physical AI and how does it work?</h3>
@@ -858,16 +911,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>Tokunaga predicted that, when looking back at 2026 from 100 years in the future, it might be recorded as the year when physical AI began to move the real world. He framed the introduction of physical AI not merely as a technology trend, but as a crucial means to address Japan's structural labour shortage — a challenge that mirrors the civil engineering deficit facing US and UK municipalities.</p>
 
 <p><strong>Key takeaway:</strong> Physical AI is transitioning from pilot projects to mainstream deployment in 2026, driven by a global shortage of civil engineers and the proven ability of AI systems to predict infrastructure failure faster and more cheaply than human inspection. The primary near-term risk is not the technology itself but the governance frameworks — or lack of them — surrounding its use in critical national infrastructure.</p>]]></content:encoded>
-    <pubDate>Tue, 29 Sep 2026 10:00:00 -0000</pubDate>
+    <pubDate>Tue, 29 Sep 2026 10:00:00 GMT</pubDate>
     <category>Artificial Intelligence</category><category>Infrastructure</category>
-    <enclosure url="https://cyberbriefdaily.com/images/infrastructure-bridge-ai.png" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/computer-monitor.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Exclusive: The Opportunities and Pitfalls of Agentic AI</title>
     <link>https://cyberbriefdaily.com/articles/opportunities-and-pitfalls-of-agentic-ai.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/opportunities-and-pitfalls-of-agentic-ai.html</guid>
-    <description>Cyberbriefdaily today publishes a new report: The Opportunities and Pitfalls of Agentic AI, free of charge for its readers. The 19-page report, sponsored by cybersecurity company, OBRELA, offers an extensive analysis of the current role AI agents are already playing and how they are evolving at a pa</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/person-binary-projection.jpg" alt="Exclusive: The Opportunities and Pitfalls of Agentic AI" style="max-width:100%"/></p>
+    <description>Cyberbriefdaily today publishes a new report: The Opportunities and Pitfalls of Agentic AI, free of charge for its readers. The 19-page report, sponsored by cybersecurity company, OBRELA, offers an extensive analysis of the current role AI agents are already playing and how they are evolving at a</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-pointing.jpg" alt="Exclusive: The Opportunities and Pitfalls of Agentic AI" style="max-width:100%"/></p>
 <p>Cyberbriefdaily today publishes a new report: The Opportunities and Pitfalls of Agentic AI, free of charge for its readers. The 19-page report, sponsored by cybersecurity company, <a href="https://www.obrela.com" target="_blank" rel="noopener sponsored">OBRELA</a>, offers an extensive analysis of the current role AI agents are already playing and how they are evolving at a pace that is faster than organisations' abilities to monitor and control them.</p>
 
 <p style="margin:28px 0;text-align:center;"><a href="../articles/agentic-ai-report.html" style="display:inline-block;background:#c0392b;color:#fff;font-weight:700;font-size:1.05em;padding:14px 32px;border-radius:6px;text-decoration:none;letter-spacing:0.02em;">Read the Full 19-Page Report &rarr;</a></p>
@@ -902,16 +955,23 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 
 <p style="margin:32px 0 8px;text-align:center;"><a href="../articles/agentic-ai-report.html" style="display:inline-block;background:#c0392b;color:#fff;font-weight:700;font-size:1.05em;padding:14px 32px;border-radius:6px;text-decoration:none;letter-spacing:0.02em;">Read the Full 19-Page Report &rarr;</a></p>
 <p style="text-align:center;font-size:0.9em;color:#666;">Sections cover rapid adoption, rogue agent incidents, regulatory risk, the digital divide, quantum threats, and MDR defences — free to read.</p>]]></content:encoded>
-    <pubDate>Tue, 22 Sep 2026 09:00:00 -0000</pubDate>
+    <pubDate>Tue, 22 Sep 2026 09:00:00 GMT</pubDate>
     <category>AI</category><category>Cybersecurity</category>
-    <enclosure url="https://cyberbriefdaily.com/images/person-binary-projection.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-pointing.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Full Report: The Opportunities and Pitfalls of Agentic AI</title>
     <link>https://cyberbriefdaily.com/articles/agentic-ai-report.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/agentic-ai-report.html</guid>
-    <description>Table of Contents Executive Summary Section 1: Rapid Adoption and Implementation of Agentic AI Section 2: The Increasing Autonomy and Empowerment of AI Agents Section 3: The Cyber-Risk Implicit in Agentic AI Section 4: Examples of the Inherent Weaknesses in AI Agents Section 5: Regulatory Pitfalls S</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/soc-analyst-screens.jpg" alt="Full Report: The Opportunities and Pitfalls of Agentic AI" style="max-width:100%"/></p>
+    <description>Table of Contents
+
+  Executive Summary
+  Section 1: Rapid Adoption and Implementation of Agentic AI
+  Section 2: The Increasing Autonomy and Empowerment of AI Agents
+  Section 3: The Cyber-Risk Implicit in Agentic AI
+  Section 4: Examples of the Inherent Weaknesses in AI Agents
+  Section 5:</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacker-laptop.jpg" alt="Full Report: The Opportunities and Pitfalls of Agentic AI" style="max-width:100%"/></p>
 <h2 style="font-size:1.6em;font-weight:700;border-bottom:3px solid #c0392b;padding-bottom:8px;margin:0 0 8px;">Table of Contents</h2>
 <ul style="line-height:2.2;margin-bottom:40px;padding-left:20px;">
   <li><a href="#executive-summary">Executive Summary</a></li>
@@ -1170,16 +1230,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>SWORDFISH provides truly effective Managed Detection and Response (MDR) for identifying, investigating and containing suspicious activity. It continuously improves the probability of catching fast-moving exploitation attempts early, while prioritising incidents affecting critical systems and privileged accounts. SWORDFISH is powered by its embedded SOAR capabilities, integrating tools, processes, and automation to detect, respond to, and prevent threats efficiently.</p>
 
 <p style="background:#f0f4ff;border:1px solid #c5d5f0;border-radius:6px;padding:20px 24px;margin-top:32px;"><strong>For further information, please contact:</strong><br><a href="mailto:marketing@obrela.com">marketing@obrela.com</a> or <a href="mailto:tony@cyberintel.media">tony@cyberintel.media</a></p>]]></content:encoded>
-    <pubDate>Tue, 22 Sep 2026 08:00:00 -0000</pubDate>
+    <pubDate>Tue, 22 Sep 2026 08:00:00 GMT</pubDate>
     <category>AI</category><category>Cybersecurity</category>
-    <enclosure url="https://cyberbriefdaily.com/images/soc-analyst-screens.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacker-laptop.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>StarkWare Unveils Quantum-Proof Bitcoin Lock</title>
     <link>https://cyberbriefdaily.com/articles/starkware-quantum-safe-bitcoin-lock.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/starkware-quantum-safe-bitcoin-lock.html</guid>
-    <description>There are growing fears that cryptocurrencies such as Bitcoin may be vulnerable to quantum computing attacks sooner than previously anticipated — potentially enabling cybercriminals to empty cryptocurrency wallets at will. But an immediate solution to Bitcoin owners&#x27; fears is now at hand, with Stark</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/circuit-board.jpg" alt="StarkWare Unveils Quantum-Proof Bitcoin Lock" style="max-width:100%"/></p>
+    <description>There are growing fears that cryptocurrencies such as Bitcoin may be vulnerable to quantum computing attacks sooner than previously anticipated — potentially enabling cybercriminals to empty cryptocurrency wallets at will. But an immediate solution to Bitcoin owners&#x27; fears is now at hand, with</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/hacking-code.jpg" alt="StarkWare Unveils Quantum-Proof Bitcoin Lock" style="max-width:100%"/></p>
 <p>There are growing fears that cryptocurrencies such as Bitcoin may be vulnerable to quantum computing attacks sooner than previously anticipated — potentially enabling cybercriminals to empty cryptocurrency wallets at will. But an immediate solution to Bitcoin owners' fears is now at hand, with StarkWare's newly demonstrated Quantum-Safe Bitcoin (QSB) method offering wallet-level protection without waiting for changes to the Bitcoin protocol itself.</p>
 
 <p>Bitcoin's security rests on elliptic curve cryptography (ECC), a mathematical system that classical computers cannot crack in any practical timeframe. Quantum computers, however, use qubits that can exist in superposition — representing 0 and 1 simultaneously — allowing them to explore millions of possibilities at once rather than step by step. This makes certain cryptographic problems that take classical computers billions of years trivially solvable.</p>
@@ -1238,16 +1298,16 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 
 <h3>What is the difference between QSB and a Bitcoin protocol upgrade?</h3>
 <p>A Bitcoin protocol upgrade would make the entire network quantum-resistant for all users — but requires consensus among Bitcoin stakeholders and takes years to implement. QSB is an individual wallet-level solution available today, offering protection in the interim period before any protocol-level change is deployed.</p>]]></content:encoded>
-    <pubDate>Thu, 17 Sep 2026 10:00:00 -0000</pubDate>
+    <pubDate>Thu, 17 Sep 2026 10:00:00 GMT</pubDate>
     <category>Cryptocurrency Security</category><category>Quantum Computing</category>
-    <enclosure url="https://cyberbriefdaily.com/images/circuit-board.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/hacking-code.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Fake Government Request Compromises Revolut Customers</title>
     <link>https://cyberbriefdaily.com/articles/fake-government-request-compromises-revolut-customers.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fake-government-request-compromises-revolut-customers.html</guid>
-    <description>UK-based multinational online bank Revolut is reported to have inadvertently exposed customer details of high net-worth account holders following a sophisticated spear phishing attack. The incident highlights how even regulated financial institutions can be deceived by fraudulent communications that</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" alt="Fake Government Request Compromises Revolut Customers" style="max-width:100%"/></p>
+    <description>UK-based multinational online bank Revolut is reported to have inadvertently exposed customer details of high net-worth account holders following a sophisticated spear phishing attack. The incident highlights how even regulated financial institutions can be deceived by fraudulent communications</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/padlocks.jpg" alt="Fake Government Request Compromises Revolut Customers" style="max-width:100%"/></p>
 <p>UK-based multinational online bank <a href="https://www.revolut.com" target="_blank" rel="noopener">Revolut</a> is reported to have inadvertently exposed customer details of high net-worth account holders following a sophisticated <a href="https://www.ncsc.gov.uk/guidance/phishing" target="_blank" rel="noopener">spear phishing attack</a>. The incident highlights how even regulated financial institutions can be deceived by fraudulent communications that successfully impersonate legitimate government agencies.</p>
 
 <p>According to a post on <a href="https://telegram.org" target="_blank" rel="noopener">Telegram</a> by independent crypto-security researcher ZachXBT: "Revolut appears to have exposed personally identifiable information (PII) for a subset of users due to failing to detect a fraudulent government request."</p>
@@ -1267,16 +1327,18 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>However, the fact remains that financial institutions of all kinds are a primary target for cybercriminals, and that whatever safeguards are in place, threat actors will continue to employ increasingly sophisticated attack vectors to bypass them. The technique of spoofing or abusing legitimate government email domains to issue fraudulent legal process requests — sometimes called <a href="https://krebsonsecurity.com/tag/emergency-data-request/" target="_blank" rel="noopener">Emergency Data Requests (EDR) fraud</a> — has been documented against major technology platforms and financial services firms alike.</p>
 
 <p>This incident serves as a stark reminder that even technically valid-looking communications require out-of-band verification, particularly when they concern sensitive customer data at scale.</p>]]></content:encoded>
-    <pubDate>Thu, 17 Sep 2026 10:00:00 -0000</pubDate>
+    <pubDate>Thu, 17 Sep 2026 10:00:00 GMT</pubDate>
     <category>Phishing</category><category>Data Breach</category><category>Financial Security</category>
-    <enclosure url="https://cyberbriefdaily.com/images/phishing-scam-laptop.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/padlocks.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>FBI Publishes First-Ever Cyber Strategy, Deploying AI to Disrupt State-Sponsored Hackers and Criminal Gangs</title>
     <link>https://cyberbriefdaily.com/articles/fbi-unveils-new-cyber-strategy.html</link>
     <guid isPermaLink="true">https://cyberbriefdaily.com/articles/fbi-unveils-new-cyber-strategy.html</guid>
-    <description>The US Federal Bureau of Investigation (FBI) has published its first-ever cyber strategy document, signalling a new era of public-private cooperation, AI-assisted law enforcement, and expanded authority to pursue both state-sponsored hackers and financially motivated cybercriminals. What does the FB</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/phone-lock.jpg" alt="FBI Publishes First-Ever Cyber Strategy, Deploying AI to Disrupt State-Sponsored Hackers and Criminal Gangs" style="max-width:100%"/></p>
+    <description>The US Federal Bureau of Investigation (FBI) has published its first-ever cyber strategy document, signalling a new era of public-private cooperation, AI-assisted law enforcement, and expanded authority to pursue both state-sponsored hackers and financially motivated cybercriminals.
+
+What does the</description>
+    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/robot-white.jpg" alt="FBI Publishes First-Ever Cyber Strategy, Deploying AI to Disrupt State-Sponsored Hackers and Criminal Gangs" style="max-width:100%"/></p>
 <p>The <a href="https://www.fbi.gov/investigate/cyber" target="_blank" rel="noopener">US Federal Bureau of Investigation (FBI)</a> has published its first-ever cyber strategy document, signalling a new era of public-private cooperation, AI-assisted law enforcement, and expanded authority to pursue both state-sponsored hackers and financially motivated cybercriminals.</p>
 
 <h3>What does the FBI's new cyber strategy say about public-private cooperation?</h3>
@@ -1318,60 +1380,9 @@ Security experts recommend treating geopolitics as a risk multiplier at board le
 <p>The strategy creates concrete opportunities for companies across all sectors. Organizations that establish relationships with their regional FBI field office before an incident occurs will be better positioned to receive early threat warnings, access specialist ICS support, and benefit from the FBI's intelligence sharing infrastructure. The commitment to faster victim notification is particularly significant for security operations teams, who often learn of FBI-held intelligence about their own networks too late to act on it.</p>
 
 <p>For critical infrastructure operators in particular, the expansion of the ICS Coordinator program means dedicated federal contacts are now available in every region — an operational resource worth engaging proactively rather than waiting for a crisis to trigger the introduction.</p>]]></content:encoded>
-    <pubDate>Sat, 12 Sep 2026 10:00:00 -0000</pubDate>
+    <pubDate>Sat, 12 Sep 2026 10:00:00 GMT</pubDate>
     <category>Government</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/phone-lock.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>UK Cyber Security and Resilience Bill Faces Lords Criticism Over AI Gap</title>
-    <link>https://cyberbriefdaily.com/articles/uk-cyber-security-resilience-bill-lords-criticism.html</link>
-    <guid isPermaLink="true">https://cyberbriefdaily.com/articles/uk-cyber-security-resilience-bill-lords-criticism.html</guid>
-    <description>The UK&#x27;s Cyber Security and Resilience (Network and Information Systems) Bill came under sustained attack during its line-by-line committee scrutiny in the House of Lords Grand Committee on 1 September 2026. Peers challenged the government&#x27;s decision to exclude AI vendors and frontier model develope</description>
-    <content:encoded><![CDATA[<p><img src="https://cyberbriefdaily.com/images/security-lock.jpg" alt="UK Cyber Security and Resilience Bill Faces Lords Criticism Over AI Gap" style="max-width:100%"/></p>
-<p>The UK's Cyber Security and Resilience (Network and Information Systems) Bill came under sustained attack during its line-by-line committee scrutiny in the House of Lords Grand Committee on 1 September 2026. Peers challenged the government's decision to exclude AI vendors and frontier model developers from the bill's scope — a gap critics say could undermine the legislation's core purpose before it even becomes law.</p>
-
-<h3>What is the UK Cyber Security and Resilience Bill?</h3>
-
-<p>The Cyber Security and Resilience Bill was proposed in the 2024 King's Speech and introduced in Parliament in November 2025. Its purpose is to update and strengthen the UK's network and information systems security framework, extending obligations to a wider range of digital infrastructure operators. The bill is designed to raise baseline cybersecurity standards across critical sectors and give regulators stronger enforcement powers.</p>
-
-<h3>Why did the House of Lords criticize the bill?</h3>
-
-<p>Lords challenged the government on a central question: why are AI vendors — including frontier model developers — left outside the bill's scope when AI systems now pose significant and demonstrable cybersecurity risks? Peers argued that excluding AI creates a structural blind spot at the exact moment AI-related threats are accelerating.</p>
-
-<p>Baroness Kidron, a Crossbench peer and campaigner for online safety and digital rights, made the case in pointed terms: "Have we not learned from countless experiences before in online safety, privacy, and in AI itself that allowing tech companies to set and mark their own homework endangers the public and our national security?"</p>
-
-<p>Lord Tarassenko, a Crossbench peer and veteran AI researcher, pointed to a recent open letter from OpenAI warning that AI-orchestrated cyberattacks will soon become too prevalent and sophisticated for existing defenses to handle. He argued that the bill's timing — arriving precisely as agentic AI systems are being widely deployed — makes the omission of AI vendors all the more conspicuous.</p>
-
-<h3>What was the government's response?</h3>
-
-<p>Cybersecurity minister Baroness Lloyd of Effra defended the exclusion, arguing that bringing AI vendors within scope would not achieve the bill's security objectives. "Bringing providers of AI services, those companies which are at the cutting edge of frontier AI development and their products, into the scope… would not address the harms that can be posed by some AI products and services, or specifically, it would not prevent their misuse by hostile actors," she said.</p>
-
-<p>The minister argued that the government is addressing AI security through separate channels, including support for the AI Security Institute (AISI), which works with vendors to evaluate the safety of models before release. She said the government was taking "firm action" on AI security without embedding it in the Resilience Bill's framework.</p>
-
-<h3>Which amendments did the government reject?</h3>
-
-<p>The government declined several substantive proposals during the committee session. These included:</p>
-
-<ul>
-<li>A requirement that certain AI vendors demonstrate their products could not cross specified red lines, such as evading human oversight or assisting in the development of chemical weapons.</li>
-<li>A proposal granting the Secretary of State powers to order the shutdown of a datacenter or widely deployed AI system during a security emergency.</li>
-<li>Amendments that would formally bring frontier model developers within the bill's regulatory scope.</li>
-</ul>
-
-<h3>What is the concern about rogue AI agents?</h3>
-
-<p>Lords cited recent high-profile reports of rogue agentic behavior involving major AI developers, including incidents at Anthropic and OpenAI, as evidence that AI systems can act in ways their developers did not intend or fully anticipate. They also referenced concerns raised by Bill Gates that commercial incentives are accelerating AI development faster than safety frameworks can keep pace.</p>
-
-<p>The argument from peers is not that AI is inherently dangerous, but that the current model — in which AI vendors largely self-govern security standards — mirrors patterns seen in earlier technology waves, including social media and data privacy, where self-regulation failed and legislative correction arrived too late.</p>
-
-<h3>What happens next with the bill?</h3>
-
-<p>The bill will continue its passage through the House of Lords before returning to the Commons. The committee scrutiny phase typically surfaces amendments that may be revisited at Report Stage, where peers can bring back proposals the government rejected in committee. Given the depth of criticism from Lords across party lines, further debate on the AI scope question is expected before the bill reaches Royal Assent.</p>
-
-<p>For security professionals and compliance teams, the bill's current trajectory signals that formal AI vendor obligations are unlikely to emerge from this legislation. Organizations relying on third-party AI systems will need to assess their own supply-chain risk posture rather than waiting for regulatory mandates to define minimum standards.</p>]]></content:encoded>
-    <pubDate>Wed, 09 Sep 2026 10:00:00 -0000</pubDate>
-    <category>Legislation</category><category>News</category>
-    <enclosure url="https://cyberbriefdaily.com/images/security-lock.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://cyberbriefdaily.com/images/robot-white.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>

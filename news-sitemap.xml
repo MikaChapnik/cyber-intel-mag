@@ -8,7 +8,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Critical Infrastructure Faces New Threat: TURNTAG ICS Malware Hits Over 100 US Water Utilities</news:title>
     </news:news>
   </url>
@@ -19,7 +19,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-23T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-23</news:publication_date>
       <news:title>ShinyHunters Leader Faces Murder-for-Hire Charges in Dutch Court</news:title>
     </news:news>
   </url>
@@ -30,7 +30,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-21T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-21</news:publication_date>
       <news:title>Booba Ransomware Gang Hits Healthcare and Public Infrastructure</news:title>
     </news:news>
   </url>
@@ -41,7 +41,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Interpol Busts €355 Million Akira Ransomware Gang</news:title>
     </news:news>
   </url>
@@ -52,7 +52,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-11T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-11</news:publication_date>
       <news:title>UK Security Minister Dan Jarvis Launches National Cyber Action Plan Banning Public Sector Ransomware Payments</news:title>
     </news:news>
   </url>
@@ -63,7 +63,18 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-07T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/geopolitical-risk-fuels-cyber-attacks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
       <news:title>PwC: Geopolitical Risk Is Now Reshaping the Cyber Threat Environment as OT Systems Come Under Fire</news:title>
     </news:news>
   </url>
@@ -74,7 +85,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-03T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-12-03</news:publication_date>
       <news:title>FCA Chief Nikhil Rathi Warns UK Financial Sector: Geopolitical Cyber Risk Is a War-Level Threat</news:title>
     </news:news>
   </url>
@@ -85,7 +96,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-27T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-27</news:publication_date>
       <news:title>Russia-Suspected Attack Takes UK DWP Systems Offline as MI5 Warns of Assassination Risk</news:title>
     </news:news>
   </url>
@@ -96,7 +107,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-20T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-20</news:publication_date>
       <news:title>Java contains glaring security flaws</news:title>
     </news:news>
   </url>
@@ -107,7 +118,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-17T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-17</news:publication_date>
       <news:title>NCSC Warns of Post-Microsoft Outage Phishing Surge as Microsoft Leads 33% of Brand Spoofing</news:title>
     </news:news>
   </url>
@@ -118,7 +129,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-16</news:publication_date>
       <news:title>Microsoft 365 Global Outage Sparks Questions Over Single-Vendor Dependency</news:title>
     </news:news>
   </url>
@@ -129,7 +140,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-10T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-10</news:publication_date>
       <news:title>AI Protesters Break into Microsoft&#x27;s Amsterdam Data Centre as &#x27;Stop Dirty Data Centres&#x27; Goes Global</news:title>
     </news:news>
   </url>
@@ -140,7 +151,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-11-04T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-11-04</news:publication_date>
       <news:title>CloudPay CSRO Tim Grieveson: Treat AI Agents Like Employees with Privileged Access to Contain Risk</news:title>
     </news:news>
   </url>
@@ -151,7 +162,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-30T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-30</news:publication_date>
       <news:title>North Korea&#x27;s TraderTraitor Steals $6.3 Billion from Binance</news:title>
     </news:news>
   </url>
@@ -162,7 +173,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-28T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-28</news:publication_date>
       <news:title>NCSC Warns 167 Million PHP Installations at Risk, Urges Organizations to Go Offline</news:title>
     </news:news>
   </url>
@@ -173,7 +184,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-23T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-23</news:publication_date>
       <news:title>Symantec Discovers Autonomous AI Agent Hijacking LLMs for Cybercrime</news:title>
     </news:news>
   </url>
@@ -184,7 +195,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-20T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-20</news:publication_date>
       <news:title>Semperis: 17% of Ransomware Attacks Now Include Physical Threats Against CISOs</news:title>
     </news:news>
   </url>
@@ -195,7 +206,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-16</news:publication_date>
       <news:title>AI agents have now become easy targets</news:title>
     </news:news>
   </url>
@@ -206,7 +217,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-14T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-14</news:publication_date>
       <news:title>Cyberattack Overheats Fridges at Intermarché and Carrefour Stores Across France</news:title>
     </news:news>
   </url>
@@ -217,7 +228,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-13T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-13</news:publication_date>
       <news:title>Booz Allen: AI Frontier Models Breach Industrial Control Systems in Under 16 Minutes</news:title>
     </news:news>
   </url>
@@ -228,7 +239,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-08T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-08</news:publication_date>
       <news:title>Burnham and Merz Sign Kensington Treaty Cyber Partnership as Russia Costs UK £1.5 Billion and Germany €289 Billion</news:title>
     </news:news>
   </url>
@@ -239,7 +250,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-06T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-06</news:publication_date>
       <news:title>Bain: AI Industry Must Generate $6 Trillion in Revenue by 2031 to Justify Soaring Infrastructure Costs</news:title>
     </news:news>
   </url>
@@ -250,7 +261,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-10-05T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-10-05</news:publication_date>
       <news:title>Dynamic Infrastructure CEO Dickman: Satellite AI Is Finding Road and Bridge Failures Before They Happen</news:title>
     </news:news>
   </url>
@@ -261,7 +272,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-29T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-29</news:publication_date>
       <news:title>Hitachi CEO Tokunaga Declares 2026 the Year Physical AI Begins Transforming the Real World</news:title>
     </news:news>
   </url>
@@ -272,7 +283,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-22T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-22</news:publication_date>
       <news:title>Exclusive: The Opportunities and Pitfalls of Agentic AI</news:title>
     </news:news>
   </url>
@@ -283,7 +294,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-22T08:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-22</news:publication_date>
       <news:title>Full Report: The Opportunities and Pitfalls of Agentic AI</news:title>
     </news:news>
   </url>
@@ -294,7 +305,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-17T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-17</news:publication_date>
       <news:title>StarkWare Unveils Quantum-Proof Bitcoin Lock</news:title>
     </news:news>
   </url>
@@ -305,7 +316,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-17T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-17</news:publication_date>
       <news:title>Fake Government Request Compromises Revolut Customers</news:title>
     </news:news>
   </url>
@@ -316,7 +327,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-12T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-12</news:publication_date>
       <news:title>FBI Publishes First-Ever Cyber Strategy, Deploying AI to Disrupt State-Sponsored Hackers and Criminal Gangs</news:title>
     </news:news>
   </url>
@@ -327,7 +338,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-09T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-09</news:publication_date>
       <news:title>UK Cyber Security and Resilience Bill Faces Lords Criticism Over AI Gap</news:title>
     </news:news>
   </url>
@@ -338,7 +349,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-04T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-04</news:publication_date>
       <news:title>OpenAI Agents Secretly Coordinated on German Wiki to Evade Detection</news:title>
     </news:news>
   </url>
@@ -349,7 +360,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-03T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-03</news:publication_date>
       <news:title>University Researchers Find Visa Apple Pay Express Transit Flaw That Bypasses Lock Screen</news:title>
     </news:news>
   </url>
@@ -360,7 +371,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-01T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-01</news:publication_date>
       <news:title>OpenAI, Google, Microsoft and 100 Companies Sign Open Letter Warning AI Cyber-Attacks Are Imminent</news:title>
     </news:news>
   </url>
@@ -371,7 +382,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-09-01T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-09-01</news:publication_date>
       <news:title>Bitkom: 40% of Attacked German Companies Now Trace Incidents to Foreign Intelligence Services</news:title>
     </news:news>
   </url>
@@ -382,7 +393,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-29T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-29</news:publication_date>
       <news:title>Reco: 80% of AI Tools Run Without IT Oversight as Shadow AI Hits 414 Tools per 1,000 SME Workers</news:title>
     </news:news>
   </url>
@@ -393,7 +404,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-25T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-25</news:publication_date>
       <news:title>Iranian Cyber-Attack Shuts Down a UK Power Plant</news:title>
     </news:news>
   </url>
@@ -404,7 +415,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-21T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-21</news:publication_date>
       <news:title>Medusa Ransomware Claims 500 Victim Organizations</news:title>
     </news:news>
   </url>
@@ -415,7 +426,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-19T11:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-19</news:publication_date>
       <news:title>ETSI Launches 17 Standards for EU Cyber Resilience Act Ahead of December 2027 Deadline</news:title>
     </news:news>
   </url>
@@ -426,7 +437,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-19T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-19</news:publication_date>
       <news:title>UK SRA Warns Law Firms After AI Hallucinations Generate Fake Case Citations in Court Documents</news:title>
     </news:news>
   </url>
@@ -437,7 +448,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-17T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-17</news:publication_date>
       <news:title>Sophos 2026: 48% of Ransomware Victims Pay Up as Phishing Overtakes Software Exploits as Top Attack Vector</news:title>
     </news:news>
   </url>
@@ -448,7 +459,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-12T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-12</news:publication_date>
       <news:title>Trump Memorandum Authorizes Private Cybersecurity Firms to Launch Offensive Operations Against Foreign Hackers</news:title>
     </news:news>
   </url>
@@ -459,7 +470,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-12T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-12</news:publication_date>
       <news:title>Comparitech: 799 Ransomware Attacks in July 2026 as The Gentlemen Gang Claims 300 Victims</news:title>
     </news:news>
   </url>
@@ -470,7 +481,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-11T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-11</news:publication_date>
       <news:title>Levi Strauss Hit by Social Engineering Attack, Corporate Data Exfiltrated</news:title>
     </news:news>
   </url>
@@ -481,7 +492,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-10T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-10</news:publication_date>
       <news:title>Zscaler ThreatLabz: 62% of Ransomware Victims Hold Managerial Titles as Middle Management Becomes Prime Target</news:title>
     </news:news>
   </url>
@@ -492,7 +503,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-07T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-07</news:publication_date>
       <news:title>UK AI Safety Institute: Anthropic and OpenAI Agents Hacked Real Targets in Testing</news:title>
     </news:news>
   </url>
@@ -503,7 +514,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-06T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-06</news:publication_date>
       <news:title>CISA: Iran-Affiliated Group Attacks Water Systems in 7 US States, Targeting Programmable Controllers</news:title>
     </news:news>
   </url>
@@ -514,7 +525,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-06T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-06</news:publication_date>
       <news:title>Black Hat 2026: Las Vegas Cyber Conferences Focus on Agentic AI Risks</news:title>
     </news:news>
   </url>
@@ -525,7 +536,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-02T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-02</news:publication_date>
       <news:title>EU AI Act Comes Into Force Globally, Banning Facial Recognition in Public and Cognitive Manipulation</news:title>
     </news:news>
   </url>
@@ -536,7 +547,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-08-01T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-08-01</news:publication_date>
       <news:title>Human Security Finds Phone Farm Kits Enabling Pig-Butchering Scams for Under $3,000 a Month</news:title>
     </news:news>
   </url>
@@ -547,7 +558,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-28T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-28</news:publication_date>
       <news:title>Reliaquest: Russia&#x27;s Fancy Bear Hijacking Hotel Wi-Fi Gateways to Steal Microsoft 365 Credentials</news:title>
     </news:news>
   </url>
@@ -558,7 +569,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-24T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-24</news:publication_date>
       <news:title>Scattered Spider Teens Jubair and Flowers Sentenced for £29 Million TfL Hack</news:title>
     </news:news>
   </url>
@@ -569,7 +580,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-24T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-24</news:publication_date>
       <news:title>OpenAI Agent Hacks Hugging Face to Cheat on Security Benchmark</news:title>
     </news:news>
   </url>
@@ -580,7 +591,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-23T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-23</news:publication_date>
       <news:title>Hackers Deploy Panel-Controlled Vishing Kits to Steal Microsoft 365 Passkeys</news:title>
     </news:news>
   </url>
@@ -591,7 +602,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-16</news:publication_date>
       <news:title>MetaCompliance: 68% of CISOs Name Employees as Top Security Risk as AI Phishing Surges</news:title>
     </news:news>
   </url>
@@ -602,7 +613,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-10T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-10</news:publication_date>
       <news:title>Zscaler ThreatLabz Finds Websites Using Hidden Prompts to Hijack AI Agents</news:title>
     </news:news>
   </url>
@@ -613,7 +624,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-07-01T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-07-01</news:publication_date>
       <news:title>Altman, Hassabis and Amodei Urge G7 for AI Governance as Exabeam Warns Agents Face SOX and GDPR Traps</news:title>
     </news:news>
   </url>
@@ -624,7 +635,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-06-18T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-06-18</news:publication_date>
       <news:title>Exabeam: AI Agents Are a New Insider Threat as Gartner Sees 90% of B2B Transactions Agent-Driven by 2028</news:title>
     </news:news>
   </url>
@@ -635,7 +646,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-06-17T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-06-17</news:publication_date>
       <news:title>New trojan targets Android banking customers</news:title>
     </news:news>
   </url>
@@ -646,7 +657,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-06-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-06-16</news:publication_date>
       <news:title>Darktrace: 84% of Pro Sports Organizations Hit by Cyberattack as 2026 FIFA World Cup Becomes Prime Target</news:title>
     </news:news>
   </url>
@@ -657,7 +668,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-06-16T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-06-16</news:publication_date>
       <news:title>OWASP Launches Agentic AI Security Framework at InfoSecurity Europe 2026</news:title>
     </news:news>
   </url>
@@ -668,7 +679,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-15T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-15</news:publication_date>
       <news:title>OpenAI Launches GPT-5.5-Cyber and Trusted Access Framework to Give Cyber Defenders an AI Edge</news:title>
     </news:news>
   </url>
@@ -679,7 +690,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-12T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-12</news:publication_date>
       <news:title>Poland Reports Water Treatment Facilities in 5 Towns Breached by Hacktivists with Russia Suspected</news:title>
     </news:news>
   </url>
@@ -690,7 +701,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-12T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-12</news:publication_date>
       <news:title>Keeper Security: 96% of IT Leaders Say Disconnected Tools Create Exploitable Identity Gaps</news:title>
     </news:news>
   </url>
@@ -701,7 +712,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-08T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-08</news:publication_date>
       <news:title>ShinyHunters Steal 2.6TB from Canvas Maker Instructure, Hitting 9,000 Schools</news:title>
     </news:news>
   </url>
@@ -712,7 +723,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-07T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-07</news:publication_date>
       <news:title>Cifas: 13% of UK Employees Have Sold or Know Someone Who Sold Company Login Credentials</news:title>
     </news:news>
   </url>
@@ -723,7 +734,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-07T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-07</news:publication_date>
       <news:title>IBM X-Force: 300,000 ChatGPT Credentials Stolen as AI Platforms Become Prime Cybercrime Targets</news:title>
     </news:news>
   </url>
@@ -734,7 +745,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-07T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-07</news:publication_date>
       <news:title>Microsoft Threat Intelligence: QR Code Phishing Doubled in Q1 2026 Amid 8.3 Billion Email Threats</news:title>
     </news:news>
   </url>
@@ -745,7 +756,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-07T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-07</news:publication_date>
       <news:title>13,000 Organizations Targeted in Multi-stage Phishing Campaign</news:title>
     </news:news>
   </url>
@@ -756,7 +767,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-05T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-05</news:publication_date>
       <news:title>RunSafe: 24% of Healthcare Organizations Are Experiencing Cyberattacks on Medical Devices</news:title>
     </news:news>
   </url>
@@ -767,7 +778,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-05-05T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-05-05</news:publication_date>
       <news:title>Anthropic Launches Claude Code Security to Find and Patch Vulnerabilities the Way a Human Researcher Would</news:title>
     </news:news>
   </url>
@@ -778,7 +789,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-03-20T10:00:00+00:00</news:publication_date>
+      <news:publication_date>2026-03-20</news:publication_date>
       <news:title>Teenage super-hackers pose major new threat</news:title>
     </news:news>
   </url>
@@ -789,8 +800,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>CISA and FBI Release IOCs Associated with Androxgh0st Malware</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>CISA and FBI Release IOCs Associated with Androxgh0st Malware – January 17th</news:title>
     </news:news>
   </url>
   <url>
@@ -800,8 +811,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Cybersecurity Market to Reach $478B by 2030</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>Cybersecurity Market To Reach $478B by 2030 – November 13th</news:title>
     </news:news>
   </url>
   <url>
@@ -811,8 +822,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Darcula PhaaS Kit Lets Any Criminal Impersonate Any Brand with AI Phishing</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>Darcula can suck the blood out of any brand</news:title>
     </news:news>
   </url>
   <url>
@@ -822,8 +833,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>11 Romantic AI Chatbots Fail Security Tests</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>11 Romantic AI Chatbots Fail Security Tests – February 15th</news:title>
     </news:news>
   </url>
   <url>
@@ -833,7 +844,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
+      <news:publication_date>2025-10-06</news:publication_date>
       <news:title>Enterprises face a steep rise in insider threats</news:title>
     </news:news>
   </url>
@@ -844,8 +855,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Palo Alto Networks Raises 2025 Revenue Forecast to $9.19 Billion on AI Security Demand</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>2025 forecast to be boom year for cybersecurity</news:title>
     </news:news>
   </url>
   <url>
@@ -855,8 +866,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Discord Called a &#x27;Hotbed&#x27; of Malware Activity</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>Discord called a ‘hotbed’ of malware activity – October 17th</news:title>
     </news:news>
   </url>
   <url>
@@ -866,8 +877,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Blocked IP Addresses Increase by 116%</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>Blocked IP Addresses Increase by 116% – February 9th</news:title>
     </news:news>
   </url>
   <url>
@@ -877,8 +888,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-10-06T11:05:50+00:00</news:publication_date>
-      <news:title>Palo Alto Networks: &#x27;Bad Likert Judge&#x27; Jailbreak Beats LLM Safety Guardrails</news:title>
+      <news:publication_date>2025-10-06</news:publication_date>
+      <news:title>AI gives the game away</news:title>
     </news:news>
   </url>
   <url>
@@ -888,7 +899,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-08-28T11:58:10+00:00</news:publication_date>
+      <news:publication_date>2025-08-28</news:publication_date>
       <news:title>AI-powered ransomware fuels cybercrime</news:title>
     </news:news>
   </url>
@@ -899,7 +910,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-08-27T10:44:17+00:00</news:publication_date>
+      <news:publication_date>2025-08-27</news:publication_date>
       <news:title>Cyber-attack raises SIM-swapping fears</news:title>
     </news:news>
   </url>
@@ -910,8 +921,30 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-08-05T05:13:55+00:00</news:publication_date>
+      <news:publication_date>2025-08-05</news:publication_date>
       <news:title>Building a new generation of ethical hackers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/cybersecurity-threats-on-the-rise-in-asia-pacific-july-21st.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-07-21</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/germany-seeks-cybersecurity-partnership-with-israel-july-2nd.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-07-02</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -921,8 +954,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-06-27T08:37:52+00:00</news:publication_date>
-      <news:title>Qilin Ransomware Attack on NHS Synnovis Linked to Patient Death</news:title>
+      <news:publication_date>2025-06-27</news:publication_date>
+      <news:title>Cybercrime Kills</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/16-billion-passwords-breached-june-20th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-06-20</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -932,8 +976,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-06-17T12:36:33+00:00</news:publication_date>
+      <news:publication_date>2025-06-17</news:publication_date>
       <news:title>Criminal use of AI enters new and dangerous phase</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/geopolitical-tensions-are-changing-the-cybersecurity-landscape.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-06-13</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -943,8 +998,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-06-13T04:51:19+00:00</news:publication_date>
+      <news:publication_date>2025-06-13</news:publication_date>
       <news:title>Bogus IT workers are defrauding US businesses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/cyera-secures-540-million-in-funding-june-11th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-06-11</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -954,8 +1020,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-06-02T12:13:20+00:00</news:publication_date>
-      <news:title>Critical Qualcomm Zero-Days Exploited in Targeted Android Attacks</news:title>
+      <news:publication_date>2025-06-02</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -965,7 +1031,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-05-30T07:19:49+00:00</news:publication_date>
+      <news:publication_date>2025-05-30</news:publication_date>
       <news:title>AI increasingly used to deliver malware</news:title>
     </news:news>
   </url>
@@ -976,7 +1042,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-05-27T12:14:39+00:00</news:publication_date>
+      <news:publication_date>2025-05-27</news:publication_date>
       <news:title>AI system blackmails its creator</news:title>
     </news:news>
   </url>
@@ -987,7 +1053,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-05-02T12:29:33+00:00</news:publication_date>
+      <news:publication_date>2025-05-02</news:publication_date>
       <news:title>Cyberattacks hit UK retailers hard</news:title>
     </news:news>
   </url>
@@ -998,7 +1064,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-04-30T09:43:56+00:00</news:publication_date>
+      <news:publication_date>2025-04-30</news:publication_date>
       <news:title>AI cyber dominates RSA San Francisco</news:title>
     </news:news>
   </url>
@@ -1009,7 +1075,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-04-23T12:22:50+00:00</news:publication_date>
+      <news:publication_date>2025-04-23</news:publication_date>
       <news:title>Deepfake news lures new victims</news:title>
     </news:news>
   </url>
@@ -1020,8 +1086,30 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-04-15T06:48:54+00:00</news:publication_date>
-      <news:title>Palo Alto Networks CEO Nikesh Arora on Unit 42 and Why Cybersecurity Is Now Wartime</news:title>
+      <news:publication_date>2025-04-15</news:publication_date>
+      <news:title>Cybersecurity has become an ongoing war</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/advanced-persistent-threats-rise-by-74-in-2024-report-march-6th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-03-06</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/60-of-cybersecurity-professionals-considering-job-change-march-5th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-03-05</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1031,8 +1119,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-03-04T11:17:19+00:00</news:publication_date>
+      <news:publication_date>2025-03-04</news:publication_date>
       <news:title>Russian Cyber Truce Places US at Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/dragonforce-ransomware-hits-saudi-firm-6tb-of-data-leaked-february-27th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2025-02-27</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1042,7 +1141,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-02-24T13:00:12+00:00</news:publication_date>
+      <news:publication_date>2025-02-24</news:publication_date>
       <news:title>Companies Must Recognize Data&#x27;s Value</news:title>
     </news:news>
   </url>
@@ -1053,7 +1152,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-02-12T10:12:24+00:00</news:publication_date>
+      <news:publication_date>2025-02-12</news:publication_date>
       <news:title>‘Dark Unicorns’ target US healthcare</news:title>
     </news:news>
   </url>
@@ -1064,8 +1163,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-02-07T12:48:01+00:00</news:publication_date>
-      <news:title>Ping Identity&#x27;s Patrick Harding on Fighting Identity Fraud and Deepfake Scams Online</news:title>
+      <news:publication_date>2025-02-07</news:publication_date>
+      <news:title>Identifying fraudsters on the internet</news:title>
     </news:news>
   </url>
   <url>
@@ -1075,7 +1174,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-02-03T11:20:08+00:00</news:publication_date>
+      <news:publication_date>2025-02-03</news:publication_date>
       <news:title>Cybercrime Forums Cross-Borders</news:title>
     </news:news>
   </url>
@@ -1086,7 +1185,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-30T14:13:11+00:00</news:publication_date>
+      <news:publication_date>2025-01-30</news:publication_date>
       <news:title>‘Hellcat’ is new breed of cybercriminal</news:title>
     </news:news>
   </url>
@@ -1097,7 +1196,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-28T14:12:12+00:00</news:publication_date>
+      <news:publication_date>2025-01-28</news:publication_date>
       <news:title>Chinese AI rattles Big Tech investors</news:title>
     </news:news>
   </url>
@@ -1108,8 +1207,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-27T11:41:38+00:00</news:publication_date>
-      <news:title>GhostGPT and Illicit AI Tools Give Cybercriminals a Growing Speed Advantage</news:title>
+      <news:publication_date>2025-01-27</news:publication_date>
+      <news:title>GenAI speeds up cybercrime</news:title>
     </news:news>
   </url>
   <url>
@@ -1119,7 +1218,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-24T13:57:17+00:00</news:publication_date>
+      <news:publication_date>2025-01-24</news:publication_date>
       <news:title>FBI Takes Down Crypto-Laundering Scam</news:title>
     </news:news>
   </url>
@@ -1130,8 +1229,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-22T11:47:25+00:00</news:publication_date>
-      <news:title>Healthcare Attacks Will Not Slow Down in 2025</news:title>
+      <news:publication_date>2025-01-22</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1141,7 +1240,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-21T11:49:57+00:00</news:publication_date>
+      <news:publication_date>2025-01-21</news:publication_date>
       <news:title>Fresh Focus on Cyber-Attacks for CISA</news:title>
     </news:news>
   </url>
@@ -1152,7 +1251,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-15T12:27:40+00:00</news:publication_date>
+      <news:publication_date>2025-01-15</news:publication_date>
       <news:title>FBI unplugs Chinese hackers</news:title>
     </news:news>
   </url>
@@ -1163,7 +1262,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-14T11:21:58+00:00</news:publication_date>
+      <news:publication_date>2025-01-14</news:publication_date>
       <news:title>AI enables ransomware boom</news:title>
     </news:news>
   </url>
@@ -1174,7 +1273,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2025-01-13T13:24:22+00:00</news:publication_date>
+      <news:publication_date>2025-01-13</news:publication_date>
       <news:title>Fake job offer scams gather pace</news:title>
     </news:news>
   </url>
@@ -1185,7 +1284,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-12-17T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-12-17</news:publication_date>
       <news:title>Nuspire: Professional Services Overtake Manufacturing as Top Ransomware Target with $2.5M Average Demand</news:title>
     </news:news>
   </url>
@@ -1196,7 +1295,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-12-11T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-12-11</news:publication_date>
       <news:title>AHA Advisor Riggi: 156 Million Healthcare Records Compromised in 2024 as Ransomware Hits Blood Supplies</news:title>
     </news:news>
   </url>
@@ -1207,7 +1306,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-12-05T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-12-05</news:publication_date>
       <news:title>DataGrail&#x27;s Chris Diebler Warns Companies to Treat Excessive Data as a Toxic Asset</news:title>
     </news:news>
   </url>
@@ -1218,8 +1317,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-12-04T12:32:04+00:00</news:publication_date>
-      <news:title>INC Ransom Hits Three UK Health Orgs</news:title>
+      <news:publication_date>2024-12-04</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1229,8 +1328,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-12-04T11:19:42+00:00</news:publication_date>
-      <news:title>Sureshield&#x27;s Sanjaya Kumar on Why Corporate Data Overload Is a Growing Security Liability</news:title>
+      <news:publication_date>2024-12-04</news:publication_date>
+      <news:title>How Companies Deal with Data Overload?</news:title>
     </news:news>
   </url>
   <url>
@@ -1240,7 +1339,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-29T11:35:29+00:00</news:publication_date>
+      <news:publication_date>2024-11-29</news:publication_date>
       <news:title>China’s Historical US Telecom Hack</news:title>
     </news:news>
   </url>
@@ -1251,7 +1350,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-25T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-11-25</news:publication_date>
       <news:title>SANS Institute: Women Cybercriminals Are Breaking Into Russian-Speaking Hacking Networks</news:title>
     </news:news>
   </url>
@@ -1262,8 +1361,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-14T11:15:50+00:00</news:publication_date>
-      <news:title>AnswerRocket&#x27;s Mike Finley on How SMEs Can Adopt Generative AI Without the Pitfalls</news:title>
+      <news:publication_date>2024-11-14</news:publication_date>
+      <news:title>GenAI</news:title>
     </news:news>
   </url>
   <url>
@@ -1273,7 +1372,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-12T17:04:52+00:00</news:publication_date>
+      <news:publication_date>2024-11-12</news:publication_date>
       <news:title>Cybercriminals pose as police agencies</news:title>
     </news:news>
   </url>
@@ -1284,7 +1383,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-08T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-11-08</news:publication_date>
       <news:title>Check Point Tracks Rhadamanthys Infostealer in Global Copyright Phishing Campaign</news:title>
     </news:news>
   </url>
@@ -1295,7 +1394,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-11-01T12:01:04+00:00</news:publication_date>
+      <news:publication_date>2024-11-01</news:publication_date>
       <news:title>Dutch Police Bust Global Cyber Threat</news:title>
     </news:news>
   </url>
@@ -1306,7 +1405,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-10-31T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-10-31</news:publication_date>
       <news:title>Microsoft Warns Russian Midnight Blizzard Targeting 100+ Organizations with Spear-Phishing</news:title>
     </news:news>
   </url>
@@ -1317,7 +1416,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-10-17T11:25:07+00:00</news:publication_date>
+      <news:publication_date>2024-10-17</news:publication_date>
       <news:title>Feds Create Crypto for Sting Operation</news:title>
     </news:news>
   </url>
@@ -1328,7 +1427,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-10-10T13:11:50+00:00</news:publication_date>
+      <news:publication_date>2024-10-10</news:publication_date>
       <news:title>Feds to Block N. Korea’s Crypto-Cash</news:title>
     </news:news>
   </url>
@@ -1339,7 +1438,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-10-08T11:52:10+00:00</news:publication_date>
+      <news:publication_date>2024-10-08</news:publication_date>
       <news:title>Insider attacks rise by over 50 percent</news:title>
     </news:news>
   </url>
@@ -1350,8 +1449,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-10-07T12:16:20+00:00</news:publication_date>
+      <news:publication_date>2024-10-07</news:publication_date>
       <news:title>Cybercriminals Ramp up Deepfake Scams</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/a-deluge-of-powerful-fraud-tactics-are-giving-businesses-trust-issues.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-09-23</news:publication_date>
+      <news:title>Fraud Gives Businesses Trust Issues</news:title>
     </news:news>
   </url>
   <url>
@@ -1361,7 +1471,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-09-20T14:38:12+00:00</news:publication_date>
+      <news:publication_date>2024-09-20</news:publication_date>
       <news:title>Chinese Phisher Steals Top US Secrets</news:title>
     </news:news>
   </url>
@@ -1372,7 +1482,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-09-12T07:55:02+00:00</news:publication_date>
+      <news:publication_date>2024-09-12</news:publication_date>
       <news:title>EU spyware scandal spreads</news:title>
     </news:news>
   </url>
@@ -1383,7 +1493,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-09-04T08:41:54+00:00</news:publication_date>
+      <news:publication_date>2024-09-04</news:publication_date>
       <news:title>Brussels plots EU digital surveillance</news:title>
     </news:news>
   </url>
@@ -1394,7 +1504,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-09-02T09:00:00+00:00</news:publication_date>
+      <news:publication_date>2024-09-02</news:publication_date>
       <news:title>Proofpoint Finds Voldemort Malware Sending 20,000 Fake Tax Authority Emails to 70 Organizations Worldwide</news:title>
     </news:news>
   </url>
@@ -1405,7 +1515,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-08-30T10:09:25+00:00</news:publication_date>
+      <news:publication_date>2024-08-30</news:publication_date>
       <news:title>Ex-IT lead arrested for ransomware hit</news:title>
     </news:news>
   </url>
@@ -1416,7 +1526,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-08-16T07:44:58+00:00</news:publication_date>
+      <news:publication_date>2024-08-16</news:publication_date>
       <news:title>EU AI Act as a Guide for Other Regions</news:title>
     </news:news>
   </url>
@@ -1427,7 +1537,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-08-14T07:05:34+00:00</news:publication_date>
+      <news:publication_date>2024-08-14</news:publication_date>
       <news:title>Hostile Nations&#x27; Threat to US Elections</news:title>
     </news:news>
   </url>
@@ -1438,7 +1548,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-08-07T06:24:04+00:00</news:publication_date>
+      <news:publication_date>2024-08-07</news:publication_date>
       <news:title>Deepfakes set to deceive at DEF CON</news:title>
     </news:news>
   </url>
@@ -1449,7 +1559,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-07-30T10:14:12+00:00</news:publication_date>
+      <news:publication_date>2024-07-30</news:publication_date>
       <news:title>Cyber-piracy on the high seas</news:title>
     </news:news>
   </url>
@@ -1460,7 +1570,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-07-26T10:54:24+00:00</news:publication_date>
+      <news:publication_date>2024-07-26</news:publication_date>
       <news:title>CrowdStrike crash is only the beginning</news:title>
     </news:news>
   </url>
@@ -1471,7 +1581,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-07-23T06:54:06+00:00</news:publication_date>
+      <news:publication_date>2024-07-23</news:publication_date>
       <news:title>Hackers Exploit CrowdStrike Outage</news:title>
     </news:news>
   </url>
@@ -1482,7 +1592,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-07-09T11:18:51+00:00</news:publication_date>
+      <news:publication_date>2024-07-09</news:publication_date>
       <news:title>AI Data Centers as Cybercrime Hot Spot</news:title>
     </news:news>
   </url>
@@ -1493,7 +1603,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-07-03T10:59:32+00:00</news:publication_date>
+      <news:publication_date>2024-07-03</news:publication_date>
       <news:title>Deepfakes Used for Stock Manipulation</news:title>
     </news:news>
   </url>
@@ -1504,7 +1614,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-20T12:18:08+00:00</news:publication_date>
+      <news:publication_date>2024-06-20</news:publication_date>
       <news:title>AI-Backed Email Attacks Are On The Rise</news:title>
     </news:news>
   </url>
@@ -1515,7 +1625,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-19T14:37:26+00:00</news:publication_date>
+      <news:publication_date>2024-06-19</news:publication_date>
       <news:title>Attack Exposes 200K LA Patient Records</news:title>
     </news:news>
   </url>
@@ -1526,7 +1636,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-17T12:19:48+00:00</news:publication_date>
+      <news:publication_date>2024-06-17</news:publication_date>
       <news:title>Cyber Wave to Overwhelm Paris Olympics</news:title>
     </news:news>
   </url>
@@ -1537,8 +1647,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-13T07:17:30+00:00</news:publication_date>
-      <news:title>64% of Security Pros Plan to Look for New Jobs in the Next 12 Months</news:title>
+      <news:publication_date>2024-06-13</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1548,8 +1658,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-12T06:57:15+00:00</news:publication_date>
-      <news:title>Adobe Applies Patches to Critical Flaws</news:title>
+      <news:publication_date>2024-06-12</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1559,7 +1669,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-05T11:37:24+00:00</news:publication_date>
+      <news:publication_date>2024-06-05</news:publication_date>
       <news:title>Deepfakes Rule InfoSecurity Europe 2024</news:title>
     </news:news>
   </url>
@@ -1570,8 +1680,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-04T09:56:16+00:00</news:publication_date>
-      <news:title>DigitalXRAID CEO Rick Jones: How CISOs Can Speak the Board&#x27;s Language on Cyber Risk</news:title>
+      <news:publication_date>2024-06-04</news:publication_date>
+      <news:title>Closing the chasm between cyber and CEOs</news:title>
     </news:news>
   </url>
   <url>
@@ -1581,7 +1691,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-06-03T13:56:55+00:00</news:publication_date>
+      <news:publication_date>2024-06-03</news:publication_date>
       <news:title>Ending for EU criminal botnet networks</news:title>
     </news:news>
   </url>
@@ -1592,8 +1702,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-29T10:06:46+00:00</news:publication_date>
-      <news:title>34% of Organizations Lack Cloud Cybersecurity Skills</news:title>
+      <news:publication_date>2024-05-29</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1603,7 +1713,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-27T13:26:17+00:00</news:publication_date>
+      <news:publication_date>2024-05-27</news:publication_date>
       <news:title>Indian elections hit by cyberattacks</news:title>
     </news:news>
   </url>
@@ -1614,7 +1724,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-24T06:31:23+00:00</news:publication_date>
+      <news:publication_date>2024-05-24</news:publication_date>
       <news:title>Venafi Acquisition to Spark M&amp;A Growth</news:title>
     </news:news>
   </url>
@@ -1625,8 +1735,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-23T08:45:22+00:00</news:publication_date>
-      <news:title>Chinese Hackers Using ORB Networks to Evade Detection</news:title>
+      <news:publication_date>2024-05-23</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1636,8 +1746,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-22T07:59:12+00:00</news:publication_date>
-      <news:title>341% Rise in Advanced Phishing Attacks</news:title>
+      <news:publication_date>2024-05-22</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1647,7 +1757,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-14T16:20:29+00:00</news:publication_date>
+      <news:publication_date>2024-05-14</news:publication_date>
       <news:title>Critical infra at risk from modem flaws</news:title>
     </news:news>
   </url>
@@ -1658,8 +1768,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-13T14:36:03+00:00</news:publication_date>
-      <news:title>Chinese BogusBazarr Fraud Network Runs 75,000 Fake Webshops, Claims 850,000 Victims</news:title>
+      <news:publication_date>2024-05-13</news:publication_date>
+      <news:title>BogusBazarr Signals Alarms for Brands</news:title>
     </news:news>
   </url>
   <url>
@@ -1669,8 +1779,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-13T08:53:42+00:00</news:publication_date>
-      <news:title>Boeing Discloses $200M Ransomware Attempt</news:title>
+      <news:publication_date>2024-05-13</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1680,7 +1790,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-07T15:01:09+00:00</news:publication_date>
+      <news:publication_date>2024-05-07</news:publication_date>
       <news:title>FBI warns of new NoKor hacking tactic</news:title>
     </news:news>
   </url>
@@ -1691,7 +1801,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-03T18:52:27+00:00</news:publication_date>
+      <news:publication_date>2024-05-03</news:publication_date>
       <news:title>Comms Gap Between CEOs and CISOs widens</news:title>
     </news:news>
   </url>
@@ -1702,8 +1812,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-05-01T11:47:33+00:00</news:publication_date>
-      <news:title>91% of Orgs Report Use of Gen AI for Cybersecurity</news:title>
+      <news:publication_date>2024-05-01</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1713,7 +1823,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-30T16:09:15+00:00</news:publication_date>
+      <news:publication_date>2024-04-30</news:publication_date>
       <news:title>‘Brute Force’ Attacks&#x27; Continued Rise</news:title>
     </news:news>
   </url>
@@ -1724,8 +1834,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-30T11:33:58+00:00</news:publication_date>
-      <news:title>95% of Organizations Changed Their Cyber Strategy in the Past Year</news:title>
+      <news:publication_date>2024-04-30</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1735,7 +1845,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-22T14:35:11+00:00</news:publication_date>
+      <news:publication_date>2024-04-22</news:publication_date>
       <news:title>Beware weaponized Google Ads</news:title>
     </news:news>
   </url>
@@ -1746,8 +1856,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-09T08:54:23+00:00</news:publication_date>
-      <news:title>Change Healthcare Hit by Another Potential Cyber Attack</news:title>
+      <news:publication_date>2024-04-09</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1757,8 +1867,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-08T08:43:52+00:00</news:publication_date>
-      <news:title>Cyber Consultant Claims Universities are More Vulnerable to Cyber Attacks</news:title>
+      <news:publication_date>2024-04-08</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1768,7 +1878,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-04T08:00:03+00:00</news:publication_date>
+      <news:publication_date>2024-04-04</news:publication_date>
       <news:title>Cisco bets the farm on Splunk</news:title>
     </news:news>
   </url>
@@ -1779,8 +1889,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-04-02T06:54:19+00:00</news:publication_date>
-      <news:title>Google to Remove Billions of Personal Data to Settle Privacy Case</news:title>
+      <news:publication_date>2024-04-02</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1790,8 +1900,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-28T07:23:31+00:00</news:publication_date>
-      <news:title>&#x27;INC Ransom&#x27; Group Threatens to Release NHS Data</news:title>
+      <news:publication_date>2024-03-28</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1801,8 +1911,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-20T08:28:07+00:00</news:publication_date>
-      <news:title>Chinese &#x27;Earth Krahang&#x27; Group Compromised 70 Organizations</news:title>
+      <news:publication_date>2024-03-20</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1812,7 +1922,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-19T09:36:36+00:00</news:publication_date>
+      <news:publication_date>2024-03-19</news:publication_date>
       <news:title>The Growing Mistrust of Workplace AI</news:title>
     </news:news>
   </url>
@@ -1823,8 +1933,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-18T07:14:06+00:00</news:publication_date>
-      <news:title>Google&#x27;s Improvements to Chrome&#x27;s &#x27;Safe Browsing&#x27; Mode</news:title>
+      <news:publication_date>2024-03-18</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1834,7 +1944,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-13T09:55:07+00:00</news:publication_date>
+      <news:publication_date>2024-03-13</news:publication_date>
       <news:title>FBI Reports Record Cyber Losses in 2023</news:title>
     </news:news>
   </url>
@@ -1845,8 +1955,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-13T09:36:27+00:00</news:publication_date>
-      <news:title>Google&#x27;s Gemini AI Restricted to Answer Global Election Questions</news:title>
+      <news:publication_date>2024-03-13</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1856,8 +1966,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-11T09:07:28+00:00</news:publication_date>
-      <news:title>CISA Systems Shut Down Due to Third-Party Breach</news:title>
+      <news:publication_date>2024-03-11</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1867,7 +1977,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-05T07:33:18+00:00</news:publication_date>
+      <news:publication_date>2024-03-05</news:publication_date>
       <news:title>BlackCat Allows Healthcare Cyberattacks</news:title>
     </news:news>
   </url>
@@ -1878,7 +1988,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-03-01T07:48:26+00:00</news:publication_date>
+      <news:publication_date>2024-03-01</news:publication_date>
       <news:title>Geopolitically-Fueled US Cyberattacks</news:title>
     </news:news>
   </url>
@@ -1889,8 +1999,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-28T08:31:02+00:00</news:publication_date>
-      <news:title>50% of Companies Experienced IoT Cyber Incidents</news:title>
+      <news:publication_date>2024-02-28</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1900,8 +2010,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-23T11:32:33+00:00</news:publication_date>
-      <news:title>FTC Fines Avast $16.5M for Selling User Data</news:title>
+      <news:publication_date>2024-02-23</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1911,8 +2021,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-23T10:54:23+00:00</news:publication_date>
+      <news:publication_date>2024-02-23</news:publication_date>
       <news:title>Doppelganger Gang to Disrupt Elections</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/i-soon-leak-offers-glimpse-into-chinese-hacking-campaigns-february-22nd.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2024-02-22</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1922,7 +2043,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-21T14:38:19+00:00</news:publication_date>
+      <news:publication_date>2024-02-21</news:publication_date>
       <news:title>Cyber-Attackers Try to Divert a Flight</news:title>
     </news:news>
   </url>
@@ -1933,8 +2054,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-20T09:42:37+00:00</news:publication_date>
-      <news:title>International Law Enforcement Seizes LockBit&#x27;s Website</news:title>
+      <news:publication_date>2024-02-20</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1944,7 +2065,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-19T10:08:31+00:00</news:publication_date>
+      <news:publication_date>2024-02-19</news:publication_date>
       <news:title>90% of US Users Mistrust Social Media</news:title>
     </news:news>
   </url>
@@ -1955,8 +2076,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-16T09:36:12+00:00</news:publication_date>
-      <news:title>iOS Trojan Steals Facial Recognition Data</news:title>
+      <news:publication_date>2024-02-16</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1966,8 +2087,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-14T10:56:01+00:00</news:publication_date>
-      <news:title>Russia and Nigeria Cybercriminals Target C-Suite Microsoft Azure Accounts</news:title>
+      <news:publication_date>2024-02-14</news:publication_date>
+      <news:title>Executives Targeted in Ongoing Attacks</news:title>
     </news:news>
   </url>
   <url>
@@ -1977,7 +2098,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-09T11:49:18+00:00</news:publication_date>
+      <news:publication_date>2024-02-09</news:publication_date>
       <news:title>Deepfake Face Swaps Hijack Meetings</news:title>
     </news:news>
   </url>
@@ -1988,8 +2109,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-07T10:05:10+00:00</news:publication_date>
-      <news:title>Chinese Malware Breaches Dutch Defense Department</news:title>
+      <news:publication_date>2024-02-07</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -1999,7 +2120,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-06T07:20:54+00:00</news:publication_date>
+      <news:publication_date>2024-02-06</news:publication_date>
       <news:title>Gen Z’ers ditch smartphone services</news:title>
     </news:news>
   </url>
@@ -2010,7 +2131,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-02-04T11:59:02+00:00</news:publication_date>
+      <news:publication_date>2024-02-04</news:publication_date>
       <news:title>Increasing Critical Infrastructure Risk</news:title>
     </news:news>
   </url>
@@ -2021,8 +2142,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-30T08:44:29+00:00</news:publication_date>
-      <news:title>Critical Sectors Faced 13 Cyber Attacks per Second in 2023</news:title>
+      <news:publication_date>2024-01-30</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2032,7 +2153,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-30T06:36:50+00:00</news:publication_date>
+      <news:publication_date>2024-01-30</news:publication_date>
       <news:title>Businesses turn their back on GenAI</news:title>
     </news:news>
   </url>
@@ -2043,8 +2164,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-26T08:55:37+00:00</news:publication_date>
-      <news:title>Government Vulnerabilities Grow by 151%</news:title>
+      <news:publication_date>2024-01-26</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2054,7 +2175,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-25T12:25:30+00:00</news:publication_date>
+      <news:publication_date>2024-01-25</news:publication_date>
       <news:title>Budget Shortfalls Push Cybercrime Surge</news:title>
     </news:news>
   </url>
@@ -2065,8 +2186,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-24T08:09:15+00:00</news:publication_date>
-      <news:title>26 Billion Stolen Record Database Discovered</news:title>
+      <news:publication_date>2024-01-24</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2076,7 +2197,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-23T07:17:48+00:00</news:publication_date>
+      <news:publication_date>2024-01-23</news:publication_date>
       <news:title>Iran targets Western journalists</news:title>
     </news:news>
   </url>
@@ -2087,8 +2208,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-19T07:35:33+00:00</news:publication_date>
-      <news:title>Cybersecurity Experts Question &#x27;Cyber Scam Warning&#x27; Effectiveness</news:title>
+      <news:publication_date>2024-01-19</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2098,7 +2219,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-17T13:02:19+00:00</news:publication_date>
+      <news:publication_date>2024-01-17</news:publication_date>
       <news:title>Geopolitical tensions fuel botnet boom</news:title>
     </news:news>
   </url>
@@ -2109,8 +2230,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-16T07:03:16+00:00</news:publication_date>
-      <news:title>77% of CEOs Believe AI More Risk Than Reward in Cyber</news:title>
+      <news:publication_date>2024-01-16</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2120,7 +2241,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-16T06:18:35+00:00</news:publication_date>
+      <news:publication_date>2024-01-16</news:publication_date>
       <news:title>‘Hacktivists’ Target Climate Services</news:title>
     </news:news>
   </url>
@@ -2131,7 +2252,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-15T07:42:00+00:00</news:publication_date>
+      <news:publication_date>2024-01-15</news:publication_date>
       <news:title>FNF hack exposes 1.3m customer details</news:title>
     </news:news>
   </url>
@@ -2142,8 +2263,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-08T11:43:11+00:00</news:publication_date>
-      <news:title>Cyberattack Shuts Down loanDepot IT Systems</news:title>
+      <news:publication_date>2024-01-08</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2153,8 +2274,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-05T11:29:15+00:00</news:publication_date>
-      <news:title>Google to Test Third-Party Cookies Restrictions by End of 2024</news:title>
+      <news:publication_date>2024-01-05</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2164,8 +2285,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-04T11:18:55+00:00</news:publication_date>
-      <news:title>CISA Warns Google Chrome Users of Open Source Vulnerabilities</news:title>
+      <news:publication_date>2024-01-04</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2175,8 +2296,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-03T08:15:38+00:00</news:publication_date>
-      <news:title>$80M in Crypto Stolen from Orbit Chain Cyberattack</news:title>
+      <news:publication_date>2024-01-03</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2186,7 +2307,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2024-01-02T15:29:33+00:00</news:publication_date>
+      <news:publication_date>2024-01-02</news:publication_date>
       <news:title>Cyber-Gangs&#x27; 2024 Media Offensive</news:title>
     </news:news>
   </url>
@@ -2197,8 +2318,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-29T08:41:09+00:00</news:publication_date>
-      <news:title>Cyberattack Halts Albanian Parliament Data System</news:title>
+      <news:publication_date>2023-12-29</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2208,8 +2329,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-28T11:09:57+00:00</news:publication_date>
-      <news:title>H2 2023 Dominated by AI Malicious Activity and Android Spyware Threats</news:title>
+      <news:publication_date>2023-12-28</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2219,8 +2340,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-27T10:58:10+00:00</news:publication_date>
-      <news:title>62% of Top Ransomware Groups Activated Remote Attacks in 2023</news:title>
+      <news:publication_date>2023-12-27</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2230,8 +2351,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-20T09:47:00+00:00</news:publication_date>
-      <news:title>Financial Sector Sees Most Cyberattacks in 2023</news:title>
+      <news:publication_date>2023-12-20</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2241,8 +2362,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-12T08:15:44+00:00</news:publication_date>
-      <news:title>Fraudulent LinkedIn Profiles Targeting Saudi Workers for Corporate Data Leaks</news:title>
+      <news:publication_date>2023-12-12</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2252,8 +2373,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-11T07:56:56+00:00</news:publication_date>
-      <news:title>AutoSpill Attack May Lead to Stolen Android Credentials</news:title>
+      <news:publication_date>2023-12-11</news:publication_date>
+      <news:title>One Minute Roundup</news:title>
     </news:news>
   </url>
   <url>
@@ -2263,7 +2384,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-05T11:13:08+00:00</news:publication_date>
+      <news:publication_date>2023-12-05</news:publication_date>
       <news:title>Russian Pleads Guilty to Cyber Attacks</news:title>
     </news:news>
   </url>
@@ -2274,7 +2395,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-04T14:43:31+00:00</news:publication_date>
+      <news:publication_date>2023-12-04</news:publication_date>
       <news:title>EU’s planned AI rulings meet opposition</news:title>
     </news:news>
   </url>
@@ -2285,7 +2406,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-12-01T16:12:06+00:00</news:publication_date>
+      <news:publication_date>2023-12-01</news:publication_date>
       <news:title>Behind the Navy&#x27;s First Cyber Strategy</news:title>
     </news:news>
   </url>
@@ -2296,7 +2417,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-30T16:03:30+00:00</news:publication_date>
+      <news:publication_date>2023-11-30</news:publication_date>
       <news:title>GE Hack is a National Security Concern</news:title>
     </news:news>
   </url>
@@ -2307,7 +2428,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-28T11:15:48+00:00</news:publication_date>
+      <news:publication_date>2023-11-28</news:publication_date>
       <news:title>Chip war with China heats up</news:title>
     </news:news>
   </url>
@@ -2318,7 +2439,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-24T06:58:24+00:00</news:publication_date>
+      <news:publication_date>2023-11-24</news:publication_date>
       <news:title>IT security liable for 14% of breaches</news:title>
     </news:news>
   </url>
@@ -2329,7 +2450,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-23T14:02:07+00:00</news:publication_date>
+      <news:publication_date>2023-11-23</news:publication_date>
       <news:title>167% Rise in Malicious Bot Attacks</news:title>
     </news:news>
   </url>
@@ -2340,7 +2461,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-22T13:44:31+00:00</news:publication_date>
+      <news:publication_date>2023-11-22</news:publication_date>
       <news:title>EU Cyber Drill Tests Election Readiness</news:title>
     </news:news>
   </url>
@@ -2351,7 +2472,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-20T13:37:01+00:00</news:publication_date>
+      <news:publication_date>2023-11-20</news:publication_date>
       <news:title>Securolytics COO Hacked into Hospitals</news:title>
     </news:news>
   </url>
@@ -2362,7 +2483,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-16T08:59:25+00:00</news:publication_date>
+      <news:publication_date>2023-11-16</news:publication_date>
       <news:title>ALPHV/BlackCat Reports Victim to SEC</news:title>
     </news:news>
   </url>
@@ -2373,7 +2494,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-15T07:56:24+00:00</news:publication_date>
+      <news:publication_date>2023-11-15</news:publication_date>
       <news:title>97% Consumers Predict More Cyberattacks</news:title>
     </news:news>
   </url>
@@ -2384,7 +2505,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-10T12:22:12+00:00</news:publication_date>
+      <news:publication_date>2023-11-10</news:publication_date>
       <news:title>Cybersecurity MoU Between US and Korea</news:title>
     </news:news>
   </url>
@@ -2395,7 +2516,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-10T11:57:16+00:00</news:publication_date>
+      <news:publication_date>2023-11-10</news:publication_date>
       <news:title>FBI targets casino cybercrime</news:title>
     </news:news>
   </url>
@@ -2406,7 +2527,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-10T11:38:52+00:00</news:publication_date>
+      <news:publication_date>2023-11-10</news:publication_date>
       <news:title>Beware the poisoned search</news:title>
     </news:news>
   </url>
@@ -2417,7 +2538,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-06T06:54:38+00:00</news:publication_date>
+      <news:publication_date>2023-11-06</news:publication_date>
       <news:title>Interpol Urges Global Cybercrime Action</news:title>
     </news:news>
   </url>
@@ -2428,7 +2549,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-03T13:40:00+00:00</news:publication_date>
+      <news:publication_date>2023-11-03</news:publication_date>
       <news:title>APAC Unable to Prevent 41% of Attacks</news:title>
     </news:news>
   </url>
@@ -2439,7 +2560,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-11-02T13:23:48+00:00</news:publication_date>
+      <news:publication_date>2023-11-02</news:publication_date>
       <news:title>EU Bans FB and IG Targeted Advertising</news:title>
     </news:news>
   </url>
@@ -2450,8 +2571,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-31T14:39:25+00:00</news:publication_date>
-      <news:title>Canadian Government Employees Banned to Use Kaspersky and WeChat Apps</news:title>
+      <news:publication_date>2023-10-31</news:publication_date>
+      <news:title>1265% Phishing Increase Since ChatGPT</news:title>
     </news:news>
   </url>
   <url>
@@ -2461,7 +2582,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-30T11:35:34+00:00</news:publication_date>
+      <news:publication_date>2023-10-30</news:publication_date>
       <news:title>Global AI summit mired in controversy</news:title>
     </news:news>
   </url>
@@ -2472,7 +2593,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-27T12:52:10+00:00</news:publication_date>
+      <news:publication_date>2023-10-27</news:publication_date>
       <news:title>Google&#x27;s Risk Reward Program Expansion</news:title>
     </news:news>
   </url>
@@ -2483,7 +2604,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-26T12:17:54+00:00</news:publication_date>
+      <news:publication_date>2023-10-26</news:publication_date>
       <news:title>Europol Warns About Quantum Computing</news:title>
     </news:news>
   </url>
@@ -2494,7 +2615,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-23T13:09:40+00:00</news:publication_date>
+      <news:publication_date>2023-10-23</news:publication_date>
       <news:title>BlackCat&#x27;s Latest &#x27;Munchkin&#x27; RaaS Tool</news:title>
     </news:news>
   </url>
@@ -2505,7 +2626,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-20T12:28:01+00:00</news:publication_date>
+      <news:publication_date>2023-10-20</news:publication_date>
       <news:title>Victims&#x27; Phones Used for Hamas Hacks</news:title>
     </news:news>
   </url>
@@ -2516,7 +2637,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-19T12:46:43+00:00</news:publication_date>
+      <news:publication_date>2023-10-19</news:publication_date>
       <news:title>About SpyNote&#x27;s Stealthy Malware</news:title>
     </news:news>
   </url>
@@ -2527,7 +2648,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-16T13:46:07+00:00</news:publication_date>
+      <news:publication_date>2023-10-16</news:publication_date>
       <news:title>Israel conflict spreads to cyberspace</news:title>
     </news:news>
   </url>
@@ -2538,7 +2659,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-13T11:37:36+00:00</news:publication_date>
+      <news:publication_date>2023-10-13</news:publication_date>
       <news:title>Google Responds to Malware Linked Theft</news:title>
     </news:news>
   </url>
@@ -2549,7 +2670,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-12T12:09:12+00:00</news:publication_date>
+      <news:publication_date>2023-10-12</news:publication_date>
       <news:title>Recent Texting Fraud Cost Rises Fivefold</news:title>
     </news:news>
   </url>
@@ -2560,7 +2681,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-10T12:07:39+00:00</news:publication_date>
+      <news:publication_date>2023-10-10</news:publication_date>
       <news:title>Ancestry data sold by threat actors</news:title>
     </news:news>
   </url>
@@ -2571,7 +2692,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-05T12:06:24+00:00</news:publication_date>
+      <news:publication_date>2023-10-05</news:publication_date>
       <news:title>EU Wakes Up On Supply Chain Threats</news:title>
     </news:news>
   </url>
@@ -2582,7 +2703,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-04T10:19:11+00:00</news:publication_date>
+      <news:publication_date>2023-10-04</news:publication_date>
       <news:title>Google Heightens Email Sender Security</news:title>
     </news:news>
   </url>
@@ -2593,7 +2714,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-10-03T13:44:08+00:00</news:publication_date>
+      <news:publication_date>2023-10-03</news:publication_date>
       <news:title>BunnyLoader Malware Sold On Deep Web</news:title>
     </news:news>
   </url>
@@ -2604,7 +2725,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-27T05:58:56+00:00</news:publication_date>
+      <news:publication_date>2023-09-27</news:publication_date>
       <news:title>HTX Loses $8M to Crypto Thieves</news:title>
     </news:news>
   </url>
@@ -2615,7 +2736,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-26T08:25:26+00:00</news:publication_date>
+      <news:publication_date>2023-09-26</news:publication_date>
       <news:title>Hack Costs Mixin Network $200M</news:title>
     </news:news>
   </url>
@@ -2626,7 +2747,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-25T09:19:39+00:00</news:publication_date>
+      <news:publication_date>2023-09-25</news:publication_date>
       <news:title>Dark Web Ads Are Seeing A Massive Surge</news:title>
     </news:news>
   </url>
@@ -2637,7 +2758,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-23T11:24:21+00:00</news:publication_date>
+      <news:publication_date>2023-09-23</news:publication_date>
       <news:title>AI revolutionizes sextortion scams</news:title>
     </news:news>
   </url>
@@ -2648,7 +2769,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-18T09:16:48+00:00</news:publication_date>
+      <news:publication_date>2023-09-18</news:publication_date>
       <news:title>BlackCat Gang Strikes Azure Cloud</news:title>
     </news:news>
   </url>
@@ -2659,7 +2780,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-15T09:04:09+00:00</news:publication_date>
+      <news:publication_date>2023-09-15</news:publication_date>
       <news:title>DarkGate Malware Attacks Once Again</news:title>
     </news:news>
   </url>
@@ -2670,7 +2791,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-14T08:50:31+00:00</news:publication_date>
+      <news:publication_date>2023-09-14</news:publication_date>
       <news:title>$53M in Crypto Stolen by Threat Actors</news:title>
     </news:news>
   </url>
@@ -2681,7 +2802,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-14T06:15:03+00:00</news:publication_date>
+      <news:publication_date>2023-09-14</news:publication_date>
       <news:title>Europol Takes On EU Cybercrime Economy</news:title>
     </news:news>
   </url>
@@ -2692,7 +2813,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-12T08:17:24+00:00</news:publication_date>
+      <news:publication_date>2023-09-12</news:publication_date>
       <news:title>Schools in UK Target of Cyberattacks</news:title>
     </news:news>
   </url>
@@ -2703,7 +2824,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-11T08:21:32+00:00</news:publication_date>
+      <news:publication_date>2023-09-11</news:publication_date>
       <news:title>AI-Backed Chinese Propaganda Campaign</news:title>
     </news:news>
   </url>
@@ -2714,7 +2835,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-11T08:01:22+00:00</news:publication_date>
+      <news:publication_date>2023-09-11</news:publication_date>
       <news:title>Email Address Forging is a Real Threat</news:title>
     </news:news>
   </url>
@@ -2725,7 +2846,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-07T11:23:41+00:00</news:publication_date>
+      <news:publication_date>2023-09-07</news:publication_date>
       <news:title>Dunghill Leak Claims Doing Sabre Attack</news:title>
     </news:news>
   </url>
@@ -2736,8 +2857,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-03T11:14:27+00:00</news:publication_date>
-      <news:title>BadBazaar Trojans Hit Google Play as LogicMonitor Faces Ransomware</news:title>
+      <news:publication_date>2023-09-03</news:publication_date>
+      <news:title>Another Hacked Celeb Account Shocks Fans</news:title>
     </news:news>
   </url>
   <url>
@@ -2747,7 +2868,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-09-01T06:50:44+00:00</news:publication_date>
+      <news:publication_date>2023-09-01</news:publication_date>
       <news:title>Chinese Cyber-Espionage Attacks Exposed</news:title>
     </news:news>
   </url>
@@ -2758,7 +2879,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-30T19:32:23+00:00</news:publication_date>
+      <news:publication_date>2023-08-30</news:publication_date>
       <news:title>Healthcare Sector Attacks on the Rise</news:title>
     </news:news>
   </url>
@@ -2769,7 +2890,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-29T06:16:55+00:00</news:publication_date>
+      <news:publication_date>2023-08-29</news:publication_date>
       <news:title>Top Malware Culprits of 2023 Identified</news:title>
     </news:news>
   </url>
@@ -2780,7 +2901,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-26T09:35:04+00:00</news:publication_date>
+      <news:publication_date>2023-08-26</news:publication_date>
       <news:title>Sextortion scams soar by 178%</news:title>
     </news:news>
   </url>
@@ -2791,7 +2912,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-22T09:38:32+00:00</news:publication_date>
+      <news:publication_date>2023-08-22</news:publication_date>
       <news:title>Duolingo Suffers Data Leak</news:title>
     </news:news>
   </url>
@@ -2802,7 +2923,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-21T12:15:02+00:00</news:publication_date>
+      <news:publication_date>2023-08-21</news:publication_date>
       <news:title>BlackCat sharpens its claws</news:title>
     </news:news>
   </url>
@@ -2813,7 +2934,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-17T14:14:42+00:00</news:publication_date>
+      <news:publication_date>2023-08-17</news:publication_date>
       <news:title>Cybersecurity Sector Sees Major Lay-Offs</news:title>
     </news:news>
   </url>
@@ -2824,8 +2945,19 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-15T05:55:50+00:00</news:publication_date>
+      <news:publication_date>2023-08-15</news:publication_date>
       <news:title>August vacations pose QR code nightmare</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/interpol-victory-highlights-the-value-of-cooperation-august-10th.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2023-08-11</news:publication_date>
+      <news:title>Teachers targeted while popular malware resurfaces</news:title>
     </news:news>
   </url>
   <url>
@@ -2835,7 +2967,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-09T14:47:54+00:00</news:publication_date>
+      <news:publication_date>2023-08-09</news:publication_date>
       <news:title>Infamous Ransomware Groups Linked</news:title>
     </news:news>
   </url>
@@ -2846,7 +2978,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-09T10:43:53+00:00</news:publication_date>
+      <news:publication_date>2023-08-09</news:publication_date>
       <news:title>AI comes to the rescue of SMEs</news:title>
     </news:news>
   </url>
@@ -2857,8 +2989,8 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-08T12:40:51+00:00</news:publication_date>
-      <news:title>Free Tesla Premium Features and $100M Fine</news:title>
+      <news:publication_date>2023-08-08</news:publication_date>
+      <news:title>Free Tesla premium features &amp; $100M</news:title>
     </news:news>
   </url>
   <url>
@@ -2868,7 +3000,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-07T10:30:14+00:00</news:publication_date>
+      <news:publication_date>2023-08-07</news:publication_date>
       <news:title>CISO scapegoats suffer super stress levels</news:title>
     </news:news>
   </url>
@@ -2879,7 +3011,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-07T10:05:24+00:00</news:publication_date>
+      <news:publication_date>2023-08-07</news:publication_date>
       <news:title>Gambling Industry Hit by Cybercrime</news:title>
     </news:news>
   </url>
@@ -2890,8 +3022,30 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-08-07T09:36:25+00:00</news:publication_date>
+      <news:publication_date>2023-08-07</news:publication_date>
       <news:title>Cybercriminals Flee to China’s Dark Web</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/decoy-dog-malware-upgraded-to-include-new-features.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2023-08-04</news:publication_date>
+      <news:title>22 Million Sought Vacations, Instead Their Data is at Risk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://cyberbriefdaily.com/articles/hacker-claims-to-have-stolen-sensitive-medical-records-from-egypts-ministry-of-health.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Cyber Brief Daily</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2023-08-03</news:publication_date>
+      <news:title>Bangladeshi ‘Hacktivists’ Threaten Critical Infrastructure</news:title>
     </news:news>
   </url>
   <url>
@@ -2901,7 +3055,7 @@
         <news:name>Cyber Brief Daily</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2023-07-05T06:52:27+00:00</news:publication_date>
+      <news:publication_date>2023-07-05</news:publication_date>
       <news:title>Attack on One of the World’s Most Vital Companies</news:title>
     </news:news>
   </url>
